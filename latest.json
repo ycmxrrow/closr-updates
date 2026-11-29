@@ -1,9 +1,9 @@
 {
- "version": "2.70.0",
- "file": "releases/CLOSR-update-2.70.0.closr",
- "sha256": "85a376540aa86ca47ac60d0a5f5ddcfadc815051f0e87d0b3d83124aab5b13f2",
- "size": 3427951,
- "notes": "Fixes: typing fields can no longer lose the cursor to background activity (in CLOSR and SCANR); background emails use your real Outlook signature (logo included); stale Outlook sign-ins refresh automatically instead of failing with 403; no more false 'couldn't find in Sent Items' alerts; Today task cards expand when you click them (title opens Salesforce, only the checkbox completes) and completing no longer jumps the screen; tasks Salesforce no longer has are cleared instead of erroring; Today recovers by itself after marking an account Dead; account header shows the full address and company details; 'Mention their freight' never names the company itself and uses all your customers; one Bulk move button. Hi-Scores: Load-113301 corrected to $350, likely billing errors left out (with a Fix button on load records), plus most loads in a day/week, best quarter, biggest revenue load and top customer; settings close button top-right.",
- "published": "2026-11-29T08:06:29Z",
+ "version": "2.71.0",
+ "file": "releases/CLOSR-update-2.71.0.closr",
+ "sha256": "e9f811782bca106fc0ba2ba42858cad5c68c1c9454cb0f9520eb34394e3e1731",
+ "size": 3430864,
+ "notes": "NEWBIZ is a new-business pipeline again: it opens on Pipeline, with a Find -> Added -> Working -> First load funnel, today's new-business to-dos (follow-ups due, Track Matches, leads not yet in Salesforce, hot leads with no next step, new accounts with no open task, top fresh fits) each with a one-click action, and a Won from NEWBIZ list. Find leads, My leads, Track Match and Revive all stay and feed the pipeline.",
+ "published": "2026-11-29T08:35:01Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
