@@ -1,9 +1,9 @@
 {
- "version": "2.69.2",
- "file": "releases/CLOSR-update-2.69.2.closr",
- "sha256": "8bac3cc9f42fecc0d794260e8118e9d18777cdca53476b7126502b74c798466d",
- "size": 3419281,
- "notes": "SCANR's logo now sits in the same place as the CLOSR and NEWBIZ titles (no jump when switching), with its subtitle and a short red rule underneath like CLOSR; the page uses CLOSR's full width so tiles, tabs and rows line up with CLOSR's layout.",
- "published": "2026-11-25T13:19:19Z",
+ "version": "2.69.4",
+ "file": "releases/CLOSR-update-2.69.4.closr",
+ "sha256": "c209df25b5d5012102824580bf6ed46271dc6ab53238c53439e0b7e2f72806eb",
+ "size": 3420958,
+ "notes": "Emails send in the background: the composer closes as soon as you click Send and a small progress card in the bottom-left shows each email going out (Sending 2 of 10 \u00b7 name, a progress bar and ticks), then '10 emails sent' and fades away. If one fails, the card turns red and says where it stopped; if nothing went out, the composer comes back with your text.",
+ "published": "2026-11-29T07:54:30Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
