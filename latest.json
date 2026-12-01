@@ -1,9 +1,9 @@
 {
- "version": "2.79.0",
- "file": "releases/CLOSR-update-2.79.0.closr",
- "sha256": "46d9f51c797c4eead09c4df64eab80e396ea50510a724b273588ba26b62573ee",
- "size": 3474967,
- "notes": "EMAILR is now CLOSR's own email app instead of Outlook's website: your folders and subfolders with unread counts, your messages (unread, attachments, flags, importance, search, load more), emails shown in CLOSR's dark style (Light view for the original), attachments saved to Downloads, and Reply / Reply all / Forward / New email in your own font and signature (replies stay in the conversation), plus Mark read, Flag, Move, Delete (to Deleted Items) and Open in Outlook. The CLOSR card for the sender's account and the email memory stay.",
- "published": "2026-12-01T21:34:06Z",
+ "version": "2.79.1",
+ "file": "releases/CLOSR-update-2.79.1.closr",
+ "sha256": "10c581f8b1c3e0cb6d63d483e26f4a955bdbbd68eb0ac9b04de697ec03a2d1f8",
+ "size": 3476785,
+ "notes": "Right-click copy works everywhere in CLOSR (including SCANR and email bodies in EMAILR): right-click an email address or phone number to copy it without selecting it first, copy short text like names or load numbers the same way, and Cut / Copy / Paste in any text box.",
+ "published": "2026-12-01T21:37:29Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
