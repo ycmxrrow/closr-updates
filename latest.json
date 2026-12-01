@@ -1,9 +1,9 @@
 {
- "version": "2.76.0",
- "file": "releases/CLOSR-update-2.76.0.closr",
- "sha256": "b5d9ba88ee2621346948b80fc0ee0a4baf1a2be4d944f7719abddf4529f1fae1",
- "size": 3454485,
- "notes": "New emails in your Outlook inbox now show up in the notification bell (sender, subject and a preview), checked every minute while CLOSR is open; click one to open that email in Outlook in Chrome. Your own emails are skipped, nothing is duplicated, and Settings > Notifications has an Email notifications switch.",
- "published": "2026-12-01T20:33:18Z",
+ "version": "2.77.0",
+ "file": "releases/CLOSR-update-2.77.0.closr",
+ "sha256": "689bd4058b580db1e0228d2a66355d764e20b54b5fdb930cdb0d84492be5f1e3",
+ "size": 3462175,
+ "notes": "EMAILR: your real Outlook inside CLOSR (between SCANR and CLOSR), signed in through CLOSR's Microsoft session and themed in CLOSR's colors, with a panel showing who an open email is from in CLOSR (account, loads, tasks) and buttons to open the account, email with a CLOSR template, or log it to Salesforce; Outlook pop-ups open in Chrome. The cloud button works again (status and Check now, with a link to update settings). TRACKR extra stops are small outlined pickup/delivery markers numbered by type on hover (Delivery 1 of 2), with map key entries. Hi-Scores: Load-113301's billing error is corrected at the source (revenue and profit) and the Fix buttons are gone.",
+ "published": "2026-12-01T20:53:38Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
