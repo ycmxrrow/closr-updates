@@ -1,9 +1,9 @@
 {
- "version": "2.74.0",
- "file": "releases/CLOSR-update-2.74.0.closr",
- "sha256": "4519e5c9acee775ee6c108f81e05cdb6dc9e0ac0d23099778671f6e95a6fe644",
- "size": 3447383,
- "notes": "No more page jumps: Expand All / Collapse All and other clicks no longer shift the screen (account details are remembered instead of reloading and pushing the page down on every redraw), your scroll position is kept when CLOSR redraws, the scrollbar's space is always reserved so the page never shifts sideways, and CLOSR only scrolls for you when what you clicked is off screen (instantly, no sliding).",
- "published": "2026-12-01T20:12:02Z",
+ "version": "2.74.1",
+ "file": "releases/CLOSR-update-2.74.1.closr",
+ "sha256": "976d1b5f0ee61bfbd6345caf67201fa453ba49eb747ed98f6d1e38c5c1598c70",
+ "size": 3447350,
+ "notes": "No page jumps at the bottom of long lists: CLOSR keeps your scroll position even when parts of the page (like the Bulk move button) are added a moment after a redraw.",
+ "published": "2026-12-01T20:15:05Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
