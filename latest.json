@@ -1,9 +1,9 @@
 {
- "version": "2.73.5",
- "file": "releases/CLOSR-update-2.73.5.closr",
- "sha256": "89b117c6105d86585e99d9643a4a5f2ae032b5646a9e22e3e3a94071925add0c",
- "size": 3444522,
- "notes": "TRACKR multi-stop loads: every middle stop now shows on the map as a numbered marker (2, 3, ...) with its name, address and date on hover, and routes run through every stop in order. Middle stops without coordinates in Salesforce are looked up by address (U.S. Census geocoder, then OpenStreetMap) and failed lookups are retried daily (e.g. Load-132410's Home Depot stop in Ypsilanti).",
- "published": "2026-12-01T18:08:27Z",
+ "version": "2.73.6",
+ "file": "releases/CLOSR-update-2.73.6.closr",
+ "sha256": "abf3df3eea466a37fc4094d844721394c28cb81f97ac0f9e836a1c3d32e78216",
+ "size": 3445646,
+ "notes": "SCANR's logo letters now sit at exactly the same height as the CLOSR title (measured on screen). TRACKR: click Tracking issues to see each load with an issue and what it is (two trucks, no ping, late...), then click a load to open it; trucks show without the circle and ring around them.",
+ "published": "2026-12-01T19:49:25Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
