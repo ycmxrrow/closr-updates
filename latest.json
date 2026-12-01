@@ -1,9 +1,9 @@
 {
- "version": "2.79.3",
- "file": "releases/CLOSR-update-2.79.3.closr",
- "sha256": "f24523e945915adec8c75bcb24c9ade33cc5b8bc80ada7971e8623f91bdd16e3",
- "size": 3477488,
- "notes": "Open tasks on the Today card: the expand arrow now sits at the end of the task row (it was dropping onto its own line and looked like an empty details section) and flips when the task is open.",
- "published": "2026-12-01T21:45:00Z",
+ "version": "2.79.4",
+ "file": "releases/CLOSR-update-2.79.4.closr",
+ "sha256": "bc022579ab5e97483c309e914221c578edda285916e88ca9313a0232d4c46e1a",
+ "size": 3478048,
+ "notes": "Today's tasks follow your working order: due date (oldest first), then !! and ! priority callbacks, then calls by time zone in calling order (EST, CST, MST, PST), then emails and other tasks, then the order you created them. Finishing, skipping or completing a task now moves to the next one in the list instead of jumping back to the top.",
+ "published": "2026-12-01T21:49:45Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
