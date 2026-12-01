@@ -1,9 +1,9 @@
 {
- "version": "2.72.8",
- "file": "releases/CLOSR-update-2.72.8.closr",
- "sha256": "2dfdb2679409227730ba5022b21795a876ca886ff83874d41db6500554a3423f",
- "size": 3442214,
- "notes": "TRACKR load details are easier to read at a glance (nothing removed): Right now shows stat tiles for Last seen, To go, ETA (with an inside/late badge) and Next check call; each stop shows a label/value grid (Arrived/Departed as 'Tue 8:14 AM', On time/Late in color, Event and Location updates, PU#/Del#) with readable hours; paperwork is a 2x2 status grid; carrier details (dispatch, truck, trailer) sit in a tidy grid next to the call buttons.",
- "published": "2026-12-01T16:52:23Z",
+ "version": "2.73.0",
+ "file": "releases/CLOSR-update-2.73.0.closr",
+ "sha256": "f42726a3a83c14ffe4be9fb51835d1408ce31741a01f7d9d8d28ec9898ca7354",
+ "size": 3442948,
+ "notes": "TRACKR trucks now drive live: each moving truck is drawn where the driver should be right now (along its road route at its recent speed) and glides forward every few seconds between MacroPoint pings; the last real ping shows as a small dot. Parked trucks stay put.",
+ "published": "2026-12-01T16:57:22Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
