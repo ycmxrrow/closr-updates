@@ -1,9 +1,9 @@
 {
- "version": "2.72.0",
- "file": "releases/CLOSR-update-2.72.0.closr",
- "sha256": "21bd817e5ae7811ae0949cc4dad261f71f92d910dae43b841b4aaafb826d3679",
- "size": 3433106,
- "notes": "TRACKR tracking, sharper: pickup and delivery are placed by their exact street address (U.S. Census geocoder, OpenStreetMap backup) and routes redrawn from there; the last ping reads as a place ('I-65 near Seymour, IN'); trucks that are parked are detected and held in place (Stopped 1 h 20 m) instead of being moved forward; heading and speed come from the real pings; and long-haul ETAs include hours-of-service breaks and resets.",
- "published": "2026-12-01T13:55:15Z",
+ "version": "2.72.1",
+ "file": "releases/CLOSR-update-2.72.1.closr",
+ "sha256": "c4d061641070919857b28b5c6c7633e517aa6780fc82ffc2d39293d8fa34f195",
+ "size": 3433966,
+ "notes": "TRACKR no longer draws straight lines across the map: solid lines are only real road paths; stretches not yet matched to roads (a gap, or the newest ping before it is routed) show as a faint dotted line, and GPS jumps get a second routing attempt instead of a straight hop. Saved trails are rebuilt once under the new rules.",
+ "published": "2026-12-01T14:01:56Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
