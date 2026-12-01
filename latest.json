@@ -1,9 +1,9 @@
 {
- "version": "2.78.0",
- "file": "releases/CLOSR-update-2.78.0.closr",
- "sha256": "17798f77f14825aab127be4bc8071eff02be9abb11022f44934fa2a224f05712",
- "size": 3464362,
- "notes": "Emails sent from CLOSR now look like Outlook emails: your own compose font and size (read from an email you sent in Outlook), Outlook's line and paragraph structure, and one blank line before your signature. After any confirmation pop-up, the keyboard comes back to where you were typing (no more being unable to edit after Cancel). TRACKR wheel zoom no longer flashes between notches, and you can zoom in to 64x. EMAILR: every email you open or receive feeds CLOSR's memory (replies to your emails are marked right away, and each account remembers its latest emails), and the CLOSR panel can be hidden for more Outlook room.",
- "published": "2026-12-01T21:17:28Z",
+ "version": "2.78.1",
+ "file": "releases/CLOSR-update-2.78.1.closr",
+ "sha256": "8ff3a4153eebf84f8eb87d65ccb2ffd723170e5b947e5c86c6baf17406bd0123",
+ "size": 3467425,
+ "notes": "EMAILR looks more like CLOSR: Outlook now uses CLOSR's fonts (Saira for text, Michroma for headings; downloaded once and kept on your computer), its top bar, search box, app rail and folder list are CLOSR black, selected folders and messages get CLOSR's red highlight instead of Outlook blue, links are CLOSR red, and menus and pop-ups use CLOSR's dark panels. Emails you write keep your own email font.",
+ "published": "2026-12-01T21:23:21Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
