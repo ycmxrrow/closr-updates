@@ -1,9 +1,9 @@
 {
- "version": "2.73.6",
- "file": "releases/CLOSR-update-2.73.6.closr",
- "sha256": "abf3df3eea466a37fc4094d844721394c28cb81f97ac0f9e836a1c3d32e78216",
- "size": 3445646,
- "notes": "SCANR's logo letters now sit at exactly the same height as the CLOSR title (measured on screen). TRACKR: click Tracking issues to see each load with an issue and what it is (two trucks, no ping, late...), then click a load to open it; trucks show without the circle and ring around them.",
- "published": "2026-12-01T19:49:25Z",
+ "version": "2.73.7",
+ "file": "releases/CLOSR-update-2.73.7.closr",
+ "sha256": "5657231cb315322f03a40f02f6d6534d467693ca0a51d5cc61cb4b8f0f9af60c",
+ "size": 3446251,
+ "notes": "TRACKR pings are readable again: each one is a small dot in the load's color with a thin light rim (no dark outline), drawn on top of the route line (including the highlighted line of the selected load) instead of underneath it.",
+ "published": "2026-12-01T19:56:21Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
