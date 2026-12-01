@@ -1,9 +1,9 @@
 {
- "version": "2.80.3",
- "file": "releases/CLOSR-update-2.80.3.closr",
- "sha256": "ace15eee495e3095e5f242c545f8c5adddf04b253532c8d3ec89be068f46de52",
- "size": 3484578,
- "notes": "closingbot fits the top bar: a slimmer button that sits clear above the route tracker line and its truck, with no hover label in the way (Ctrl+/ still opens it).",
- "published": "2026-12-01T22:33:55Z",
+ "version": "2.80.4",
+ "file": "releases/CLOSR-update-2.80.4.closr",
+ "sha256": "b89c3958809dc2c1d8ff1ac7c6a8fafcf6ed75b1abdcd51331be34de37df3875",
+ "size": 3484944,
+ "notes": "SCANR: the Email button keeps CLOSR's button shape in every state (it turned into a cramped red circle when an email check failed). Failed checks show a red-outlined 'EMAIL !' button (hover for why), and emails with files not yet in Chatter show a red 'EMAIL' button.",
+ "published": "2026-12-01T22:38:17Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
