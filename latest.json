@@ -1,9 +1,9 @@
 {
- "version": "2.78.1",
- "file": "releases/CLOSR-update-2.78.1.closr",
- "sha256": "8ff3a4153eebf84f8eb87d65ccb2ffd723170e5b947e5c86c6baf17406bd0123",
- "size": 3467425,
- "notes": "EMAILR looks more like CLOSR: Outlook now uses CLOSR's fonts (Saira for text, Michroma for headings; downloaded once and kept on your computer), its top bar, search box, app rail and folder list are CLOSR black, selected folders and messages get CLOSR's red highlight instead of Outlook blue, links are CLOSR red, and menus and pop-ups use CLOSR's dark panels. Emails you write keep your own email font.",
- "published": "2026-12-01T21:23:21Z",
+ "version": "2.79.0",
+ "file": "releases/CLOSR-update-2.79.0.closr",
+ "sha256": "46d9f51c797c4eead09c4df64eab80e396ea50510a724b273588ba26b62573ee",
+ "size": 3474967,
+ "notes": "EMAILR is now CLOSR's own email app instead of Outlook's website: your folders and subfolders with unread counts, your messages (unread, attachments, flags, importance, search, load more), emails shown in CLOSR's dark style (Light view for the original), attachments saved to Downloads, and Reply / Reply all / Forward / New email in your own font and signature (replies stay in the conversation), plus Mark read, Flag, Move, Delete (to Deleted Items) and Open in Outlook. The CLOSR card for the sender's account and the email memory stay.",
+ "published": "2026-12-01T21:34:06Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
