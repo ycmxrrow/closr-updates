@@ -1,9 +1,9 @@
 {
- "version": "2.80.4",
- "file": "releases/CLOSR-update-2.80.4.closr",
- "sha256": "b89c3958809dc2c1d8ff1ac7c6a8fafcf6ed75b1abdcd51331be34de37df3875",
- "size": 3484944,
- "notes": "SCANR: the Email button keeps CLOSR's button shape in every state (it turned into a cramped red circle when an email check failed). Failed checks show a red-outlined 'EMAIL !' button (hover for why), and emails with files not yet in Chatter show a red 'EMAIL' button.",
- "published": "2026-12-01T22:38:17Z",
+ "version": "2.80.5",
+ "file": "releases/CLOSR-update-2.80.5.closr",
+ "sha256": "a1bfd57926609d3fd3fc28963f3551eca5a5872865bd3454d32bd311c37b33ab",
+ "size": 3484978,
+ "notes": "SCANR: the All customers list opens only when you click it (no more opening on hover) and stays open until you pick a customer, click outside or press Escape.",
+ "published": "2026-12-01T22:41:33Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
