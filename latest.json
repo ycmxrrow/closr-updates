@@ -1,9 +1,9 @@
 {
- "version": "2.72.5",
- "file": "releases/CLOSR-update-2.72.5.closr",
- "sha256": "caf9e848f60d2985e5ec8f1cf1658cbc970c2e74bdce961935a31027ba7fcb9d",
- "size": 3437424,
- "notes": "SCANR buttons refined: one consistent button style and size (32px toolbar, 30px inside a load), one label size, real line icons (Upload, check), no double-boxed row buttons, and the upload box restyled to match CLOSR with the same buttons and a red Post.",
- "published": "2026-12-01T16:02:14Z",
+ "version": "2.72.6",
+ "file": "releases/CLOSR-update-2.72.6.closr",
+ "sha256": "c1f3a8f6f3350353d338006c1321a2f5d782e85acc0cc75227f80b870b804c2e",
+ "size": 3438056,
+ "notes": "TRACKR map fix: each load keeps showing its existing route until its exact-address route is ready (no more empty or flickering map after the accuracy upgrade), address and place lookups no longer hold up route drawing, and trail shapes are worked out once per update instead of on every frame.",
+ "published": "2026-12-01T16:37:34Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
