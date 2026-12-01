@@ -1,9 +1,9 @@
 {
- "version": "2.80.1",
- "file": "releases/CLOSR-update-2.80.1.closr",
- "sha256": "ee56612423cbc57ab6af2b8696b11c22f612b425565883d93161e929cb85eea1",
- "size": 3483901,
- "notes": "EMAILR 'Outlook returned 403' fix: CLOSR now keeps every Outlook sign-in token with its permissions and reads mail with the ones allowed to read it (moving past any that are refused, and refreshing the sign-in once if needed). The same fix applies to the new-email bell, signature lookup and sent-mail checks. If Outlook still refuses, EMAILR says so plainly with a Reconnect Outlook button.",
- "published": "2026-12-01T22:20:39Z",
+ "version": "2.80.2",
+ "file": "releases/CLOSR-update-2.80.2.closr",
+ "sha256": "78a0a562d0966e78ca84dfc44a5604a72afc80eeb5dbe501245e7e5370da2970",
+ "size": 3484655,
+ "notes": "TRACKR is easier to read at a glance: moving loads lead with bright routes, assigned and tendered loads are thinner and fainter, delivered loads are faint (nothing removed; hover or select any load to bring it forward), ping dots show on the load you hover or select and everywhere once you zoom in, and TRACKR opens framed on your moving trucks. Routes are stored at much finer detail (a point about every 30 m instead of 150 m) so they follow every curve; existing routes upgrade in the background while staying on screen.",
+ "published": "2026-12-01T22:29:24Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
