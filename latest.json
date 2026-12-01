@@ -1,9 +1,9 @@
 {
- "version": "2.73.1",
- "file": "releases/CLOSR-update-2.73.1.closr",
- "sha256": "c6b09e136fe718fbc72a92c283c68584ce329b68b358dad881257b3a489b4456",
- "size": 3443090,
- "notes": "SCANR: buttons now size to their labels so no text is ever cut off (Chatter was clipped); checked at 1180, 1366, 1440 and 1920 px window widths with zero clipped elements.",
- "published": "2026-12-01T17:01:49Z",
+ "version": "2.73.2",
+ "file": "releases/CLOSR-update-2.73.2.closr",
+ "sha256": "ba2bd61e52eb79eb01d7e9ef564caa021fb5f2665a46cf3485d6cdd6680ef136",
+ "size": 3443032,
+ "notes": "TRACKR: driver location pings are now small, compact dots at every zoom level (they used to swell to large discs when zoomed in).",
+ "published": "2026-12-01T17:06:26Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
