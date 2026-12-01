@@ -1,9 +1,9 @@
 {
- "version": "2.79.4",
- "file": "releases/CLOSR-update-2.79.4.closr",
- "sha256": "bc022579ab5e97483c309e914221c578edda285916e88ca9313a0232d4c46e1a",
- "size": 3478048,
- "notes": "Today's tasks follow your working order: due date (oldest first), then !! and ! priority callbacks, then calls by time zone in calling order (EST, CST, MST, PST), then emails and other tasks, then the order you created them. Finishing, skipping or completing a task now moves to the next one in the list instead of jumping back to the top.",
- "published": "2026-12-01T21:49:45Z",
+ "version": "2.79.5",
+ "file": "releases/CLOSR-update-2.79.5.closr",
+ "sha256": "936bf15d4f27749304430511c06ad106b142fcf5175560de9510f782fb401c51",
+ "size": 3479210,
+ "notes": "Today is split into Today and Overdue (buttons with counts): Today shows tasks due today, Overdue shows past-due tasks oldest first. Logging a call or sending an email for an account now completes that account's task due today or overdue in Salesforce (priority '!' task first), with an Undo; follow-up tasks you set stay open.",
+ "published": "2026-12-01T21:55:08Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
