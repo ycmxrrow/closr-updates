@@ -1,9 +1,9 @@
 {
- "version": "2.75.0",
- "file": "releases/CLOSR-update-2.75.0.closr",
- "sha256": "555d61084e76474c723f6a23f8b0725d559cbcab6d222e520957ab089a8eaf05",
- "size": 3452454,
- "notes": "Email learns from you: CLOSR now remembers the lines you add (and where), sentences you delete or rewrite (matched by meaning, not exact wording), your greeting and sign-off, and your subject for each email type; after two matching edits your drafts come out your way. It also learns the next task you set after each email type and offers 'Set it' in one click after sending. Settings > Email lists everything it learned, with a remove button for each item and a reset.",
- "published": "2026-12-01T20:23:10Z",
+ "version": "2.76.0",
+ "file": "releases/CLOSR-update-2.76.0.closr",
+ "sha256": "b5d9ba88ee2621346948b80fc0ee0a4baf1a2be4d944f7719abddf4529f1fae1",
+ "size": 3454485,
+ "notes": "New emails in your Outlook inbox now show up in the notification bell (sender, subject and a preview), checked every minute while CLOSR is open; click one to open that email in Outlook in Chrome. Your own emails are skipped, nothing is duplicated, and Settings > Notifications has an Email notifications switch.",
+ "published": "2026-12-01T20:33:18Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
