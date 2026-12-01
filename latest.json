@@ -1,9 +1,9 @@
 {
- "version": "2.72.3",
- "file": "releases/CLOSR-update-2.72.3.closr",
- "sha256": "f8c459a087565dc517f9f2c8a25e1e84784a90356ee01316ea4a4f19f3599464",
- "size": 3436100,
- "notes": "TRACKR trails are solid road lines again, with no dotted segments: any stretch not yet matched to roads is filled with the matching piece of the load's planned truck route, and a stretch that is clearly off the plan is left out instead of being drawn straight or dotted.",
- "published": "2026-12-01T14:13:36Z",
+ "version": "2.72.4",
+ "file": "releases/CLOSR-update-2.72.4.closr",
+ "sha256": "c3380c6a1d28287185ff63128399904f68ff7327cdfb3eb7c5b9af233400a2a6",
+ "size": 3436475,
+ "notes": "SCANR upload box: the comment field now always takes the keyboard, even right after the file picker closes or after dragging files in from Finder/Explorer (CLOSR brings its window forward and hands the keyboard to SCANR), so you can type your comment without restarting.",
+ "published": "2026-12-01T15:57:51Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
