@@ -1,9 +1,9 @@
 {
- "version": "2.74.1",
- "file": "releases/CLOSR-update-2.74.1.closr",
- "sha256": "976d1b5f0ee61bfbd6345caf67201fa453ba49eb747ed98f6d1e38c5c1598c70",
- "size": 3447350,
- "notes": "No page jumps at the bottom of long lists: CLOSR keeps your scroll position even when parts of the page (like the Bulk move button) are added a moment after a redraw.",
- "published": "2026-12-01T20:15:05Z",
+ "version": "2.75.0",
+ "file": "releases/CLOSR-update-2.75.0.closr",
+ "sha256": "555d61084e76474c723f6a23f8b0725d559cbcab6d222e520957ab089a8eaf05",
+ "size": 3452454,
+ "notes": "Email learns from you: CLOSR now remembers the lines you add (and where), sentences you delete or rewrite (matched by meaning, not exact wording), your greeting and sign-off, and your subject for each email type; after two matching edits your drafts come out your way. It also learns the next task you set after each email type and offers 'Set it' in one click after sending. Settings > Email lists everything it learned, with a remove button for each item and a reset.",
+ "published": "2026-12-01T20:23:10Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
