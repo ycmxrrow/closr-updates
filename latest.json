@@ -1,9 +1,9 @@
 {
- "version": "2.72.4",
- "file": "releases/CLOSR-update-2.72.4.closr",
- "sha256": "c3380c6a1d28287185ff63128399904f68ff7327cdfb3eb7c5b9af233400a2a6",
- "size": 3436475,
- "notes": "SCANR upload box: the comment field now always takes the keyboard, even right after the file picker closes or after dragging files in from Finder/Explorer (CLOSR brings its window forward and hands the keyboard to SCANR), so you can type your comment without restarting.",
- "published": "2026-12-01T15:57:51Z",
+ "version": "2.72.5",
+ "file": "releases/CLOSR-update-2.72.5.closr",
+ "sha256": "caf9e848f60d2985e5ec8f1cf1658cbc970c2e74bdce961935a31027ba7fcb9d",
+ "size": 3437424,
+ "notes": "SCANR buttons refined: one consistent button style and size (32px toolbar, 30px inside a load), one label size, real line icons (Upload, check), no double-boxed row buttons, and the upload box restyled to match CLOSR with the same buttons and a red Post.",
+ "published": "2026-12-01T16:02:14Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
