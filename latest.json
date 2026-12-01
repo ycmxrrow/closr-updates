@@ -1,9 +1,9 @@
 {
- "version": "2.80.2",
- "file": "releases/CLOSR-update-2.80.2.closr",
- "sha256": "78a0a562d0966e78ca84dfc44a5604a72afc80eeb5dbe501245e7e5370da2970",
- "size": 3484655,
- "notes": "TRACKR is easier to read at a glance: moving loads lead with bright routes, assigned and tendered loads are thinner and fainter, delivered loads are faint (nothing removed; hover or select any load to bring it forward), ping dots show on the load you hover or select and everywhere once you zoom in, and TRACKR opens framed on your moving trucks. Routes are stored at much finer detail (a point about every 30 m instead of 150 m) so they follow every curve; existing routes upgrade in the background while staying on screen.",
- "published": "2026-12-01T22:29:24Z",
+ "version": "2.80.3",
+ "file": "releases/CLOSR-update-2.80.3.closr",
+ "sha256": "ace15eee495e3095e5f242c545f8c5adddf04b253532c8d3ec89be068f46de52",
+ "size": 3484578,
+ "notes": "closingbot fits the top bar: a slimmer button that sits clear above the route tracker line and its truck, with no hover label in the way (Ctrl+/ still opens it).",
+ "published": "2026-12-01T22:33:55Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
