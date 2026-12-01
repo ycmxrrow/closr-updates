@@ -1,9 +1,9 @@
 {
- "version": "2.72.6",
- "file": "releases/CLOSR-update-2.72.6.closr",
- "sha256": "c1f3a8f6f3350353d338006c1321a2f5d782e85acc0cc75227f80b870b804c2e",
- "size": 3438056,
- "notes": "TRACKR map fix: each load keeps showing its existing route until its exact-address route is ready (no more empty or flickering map after the accuracy upgrade), address and place lookups no longer hold up route drawing, and trail shapes are worked out once per update instead of on every frame.",
- "published": "2026-12-01T16:37:34Z",
+ "version": "2.72.7",
+ "file": "releases/CLOSR-update-2.72.7.closr",
+ "sha256": "96f15e3b10e46b4131b6d19d84195c8b33626be137e811cc68ae561ae7411674",
+ "size": 3440007,
+ "notes": "Cloud updates moved into Settings: a new Updates section (status, GitHub repository with Connect, GitHub key, private data key) and a Check now button next to Sync now. The version menu keeps Connections and Sync.",
+ "published": "2026-12-01T16:41:55Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
