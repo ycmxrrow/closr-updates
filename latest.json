@@ -1,9 +1,9 @@
 {
- "version": "2.79.2",
- "file": "releases/CLOSR-update-2.79.2.closr",
- "sha256": "49293acf35fb87da97780e3eae116776e7feca6ef5f0eb2705c4c074c265431f",
- "size": 3477500,
- "notes": "closingbot moved into the top bar (a smaller button between the section tabs and the notification bell, in every section); its panel opens just under the top bar, so nothing sits in the bottom-right corner anymore.",
- "published": "2026-12-01T21:41:46Z",
+ "version": "2.79.3",
+ "file": "releases/CLOSR-update-2.79.3.closr",
+ "sha256": "f24523e945915adec8c75bcb24c9ade33cc5b8bc80ada7971e8623f91bdd16e3",
+ "size": 3477488,
+ "notes": "Open tasks on the Today card: the expand arrow now sits at the end of the task row (it was dropping onto its own line and looked like an empty details section) and flips when the task is open.",
+ "published": "2026-12-01T21:45:00Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
