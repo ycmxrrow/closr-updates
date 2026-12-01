@@ -1,9 +1,9 @@
 {
- "version": "2.79.1",
- "file": "releases/CLOSR-update-2.79.1.closr",
- "sha256": "10c581f8b1c3e0cb6d63d483e26f4a955bdbbd68eb0ac9b04de697ec03a2d1f8",
- "size": 3476785,
- "notes": "Right-click copy works everywhere in CLOSR (including SCANR and email bodies in EMAILR): right-click an email address or phone number to copy it without selecting it first, copy short text like names or load numbers the same way, and Cut / Copy / Paste in any text box.",
- "published": "2026-12-01T21:37:29Z",
+ "version": "2.79.2",
+ "file": "releases/CLOSR-update-2.79.2.closr",
+ "sha256": "49293acf35fb87da97780e3eae116776e7feca6ef5f0eb2705c4c074c265431f",
+ "size": 3477500,
+ "notes": "closingbot moved into the top bar (a smaller button between the section tabs and the notification bell, in every section); its panel opens just under the top bar, so nothing sits in the bottom-right corner anymore.",
+ "published": "2026-12-01T21:41:46Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
