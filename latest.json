@@ -1,9 +1,9 @@
 {
- "version": "2.72.1",
- "file": "releases/CLOSR-update-2.72.1.closr",
- "sha256": "c4d061641070919857b28b5c6c7633e517aa6780fc82ffc2d39293d8fa34f195",
- "size": 3433966,
- "notes": "TRACKR no longer draws straight lines across the map: solid lines are only real road paths; stretches not yet matched to roads (a gap, or the newest ping before it is routed) show as a faint dotted line, and GPS jumps get a second routing attempt instead of a straight hop. Saved trails are rebuilt once under the new rules.",
- "published": "2026-12-01T14:01:56Z",
+ "version": "2.72.2",
+ "file": "releases/CLOSR-update-2.72.2.closr",
+ "sha256": "061ed22bab4ff3d67bc20bc4efd365e8a176fd59e76bd61fbd75a05aebe01119",
+ "size": 3435794,
+ "notes": "SCANR load cards now match CLOSR: load numbers in CLOSR's Michroma, status pills in TRACKR's outlined style and colors, calmer outlined paperwork chips, CLOSR-style Email, Chatter, Re-check and Copy carrier request buttons, a matching customer picker, and Approve turns red only when a load's paperwork is complete.",
+ "published": "2026-12-01T14:09:25Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
