@@ -1,9 +1,9 @@
 {
- "version": "2.71.0",
- "file": "releases/CLOSR-update-2.71.0.closr",
- "sha256": "e9f811782bca106fc0ba2ba42858cad5c68c1c9454cb0f9520eb34394e3e1731",
- "size": 3430864,
- "notes": "NEWBIZ is a new-business pipeline again: it opens on Pipeline, with a Find -> Added -> Working -> First load funnel, today's new-business to-dos (follow-ups due, Track Matches, leads not yet in Salesforce, hot leads with no next step, new accounts with no open task, top fresh fits) each with a one-click action, and a Won from NEWBIZ list. Find leads, My leads, Track Match and Revive all stay and feed the pipeline.",
- "published": "2026-11-29T08:35:01Z",
+ "version": "2.72.0",
+ "file": "releases/CLOSR-update-2.72.0.closr",
+ "sha256": "21bd817e5ae7811ae0949cc4dad261f71f92d910dae43b841b4aaafb826d3679",
+ "size": 3433106,
+ "notes": "TRACKR tracking, sharper: pickup and delivery are placed by their exact street address (U.S. Census geocoder, OpenStreetMap backup) and routes redrawn from there; the last ping reads as a place ('I-65 near Seymour, IN'); trucks that are parked are detected and held in place (Stopped 1 h 20 m) instead of being moved forward; heading and speed come from the real pings; and long-haul ETAs include hours-of-service breaks and resets.",
+ "published": "2026-12-01T13:55:15Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
