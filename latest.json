@@ -1,9 +1,9 @@
 {
- "version": "2.73.9",
- "file": "releases/CLOSR-update-2.73.9.closr",
- "sha256": "f52a28673f153630b75911aab2c9a28b272aa240067983970365144c0c40a863",
- "size": 3446546,
- "notes": "Today's task card: clicking the task (title included) now expands it in place to show its details (task, due date, contact, type, priority, status and notes) instead of opening Salesforce; an 'Open in Salesforce' link sits inside the details, and the checkbox still completes the task.",
- "published": "2026-12-01T20:03:06Z",
+ "version": "2.74.0",
+ "file": "releases/CLOSR-update-2.74.0.closr",
+ "sha256": "4519e5c9acee775ee6c108f81e05cdb6dc9e0ac0d23099778671f6e95a6fe644",
+ "size": 3447383,
+ "notes": "No more page jumps: Expand All / Collapse All and other clicks no longer shift the screen (account details are remembered instead of reloading and pushing the page down on every redraw), your scroll position is kept when CLOSR redraws, the scrollbar's space is always reserved so the page never shifts sideways, and CLOSR only scrolls for you when what you clicked is off screen (instantly, no sliding).",
+ "published": "2026-12-01T20:12:02Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
