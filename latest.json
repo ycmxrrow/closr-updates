@@ -1,9 +1,9 @@
 {
- "version": "2.77.0",
- "file": "releases/CLOSR-update-2.77.0.closr",
- "sha256": "689bd4058b580db1e0228d2a66355d764e20b54b5fdb930cdb0d84492be5f1e3",
- "size": 3462175,
- "notes": "EMAILR: your real Outlook inside CLOSR (between SCANR and CLOSR), signed in through CLOSR's Microsoft session and themed in CLOSR's colors, with a panel showing who an open email is from in CLOSR (account, loads, tasks) and buttons to open the account, email with a CLOSR template, or log it to Salesforce; Outlook pop-ups open in Chrome. The cloud button works again (status and Check now, with a link to update settings). TRACKR extra stops are small outlined pickup/delivery markers numbered by type on hover (Delivery 1 of 2), with map key entries. Hi-Scores: Load-113301's billing error is corrected at the source (revenue and profit) and the Fix buttons are gone.",
- "published": "2026-12-01T20:53:38Z",
+ "version": "2.77.1",
+ "file": "releases/CLOSR-update-2.77.1.closr",
+ "sha256": "89833d01a5ff9fc258ab976ac101d172859790c9e4583681b8421b0f331242af",
+ "size": 3461977,
+ "notes": "TRACKR pings are small dots again at every zoom: their outline is now 1 pixel on screen (it was scaling up with the map into large white rings). Also fixes EMAILR showing over other sections; it now appears only when EMAILR is open.",
+ "published": "2026-12-01T21:00:44Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
