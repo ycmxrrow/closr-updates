@@ -1,9 +1,9 @@
 {
- "version": "2.73.8",
- "file": "releases/CLOSR-update-2.73.8.closr",
- "sha256": "1ee033bd809159b6b5b2812206015cd5521e4fb3f46b708fcfd007b6589110a1",
- "size": 3446099,
- "notes": "CLOSR tabs: My Tasks now comes before All accounts (Today, My Tasks, All accounts).",
- "published": "2026-12-01T19:59:26Z",
+ "version": "2.73.9",
+ "file": "releases/CLOSR-update-2.73.9.closr",
+ "sha256": "f52a28673f153630b75911aab2c9a28b272aa240067983970365144c0c40a863",
+ "size": 3446546,
+ "notes": "Today's task card: clicking the task (title included) now expands it in place to show its details (task, due date, contact, type, priority, status and notes) instead of opening Salesforce; an 'Open in Salesforce' link sits inside the details, and the checkbox still completes the task.",
+ "published": "2026-12-01T20:03:06Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
