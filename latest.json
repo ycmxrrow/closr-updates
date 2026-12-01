@@ -1,9 +1,9 @@
 {
- "version": "2.79.6",
- "file": "releases/CLOSR-update-2.79.6.closr",
- "sha256": "be9901a3130e6b6e4285614eed2e65cf32c35d78db2ee9fd42f410d863f8050c",
- "size": 3479228,
- "notes": "EMAILR uses the whole window: no big title, and the folders, messages and reading pane run edge to edge under the top bar at any window size, with the extra width going to the email you're reading.",
- "published": "2026-12-01T21:58:04Z",
+ "version": "2.80.0",
+ "file": "releases/CLOSR-update-2.80.0.closr",
+ "sha256": "f5a8d4bf7c5011dbc1c8c5f0a8531efb6a688d45f14c5c4a5579a6435236f27e",
+ "size": 3483259,
+ "notes": "SPOTR and TRUCKR in EMAILR: every email has SPOTR and TRUCKR buttons (highlighted on freight bids and carrier inquiries, with a green dot when the Chrome extension is connected). TRUCKR returns its carrier reply into EMAILR's reply box, ready to send; SPOTR shows what it read, then posts to DAT and Truckstop when you confirm. Both do the work in Chrome with Chrome's own DAT and Truckstop sign-ins, through a private bridge only Chrome extensions can reach. Needs TRUCKR 1.1.20 and the SPOTR bridge update.",
+ "published": "2026-12-01T22:15:58Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
