@@ -1,9 +1,9 @@
 {
- "version": "2.80.0",
- "file": "releases/CLOSR-update-2.80.0.closr",
- "sha256": "f5a8d4bf7c5011dbc1c8c5f0a8531efb6a688d45f14c5c4a5579a6435236f27e",
- "size": 3483259,
- "notes": "SPOTR and TRUCKR in EMAILR: every email has SPOTR and TRUCKR buttons (highlighted on freight bids and carrier inquiries, with a green dot when the Chrome extension is connected). TRUCKR returns its carrier reply into EMAILR's reply box, ready to send; SPOTR shows what it read, then posts to DAT and Truckstop when you confirm. Both do the work in Chrome with Chrome's own DAT and Truckstop sign-ins, through a private bridge only Chrome extensions can reach. Needs TRUCKR 1.1.20 and the SPOTR bridge update.",
- "published": "2026-12-01T22:15:58Z",
+ "version": "2.80.1",
+ "file": "releases/CLOSR-update-2.80.1.closr",
+ "sha256": "ee56612423cbc57ab6af2b8696b11c22f612b425565883d93161e929cb85eea1",
+ "size": 3483901,
+ "notes": "EMAILR 'Outlook returned 403' fix: CLOSR now keeps every Outlook sign-in token with its permissions and reads mail with the ones allowed to read it (moving past any that are refused, and refreshing the sign-in once if needed). The same fix applies to the new-email bell, signature lookup and sent-mail checks. If Outlook still refuses, EMAILR says so plainly with a Reconnect Outlook button.",
+ "published": "2026-12-01T22:20:39Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
