@@ -1,9 +1,9 @@
 {
- "version": "2.80.5",
- "file": "releases/CLOSR-update-2.80.5.closr",
- "sha256": "a1bfd57926609d3fd3fc28963f3551eca5a5872865bd3454d32bd311c37b33ab",
- "size": 3484978,
- "notes": "SCANR: the All customers list opens only when you click it (no more opening on hover) and stays open until you pick a customer, click outside or press Escape.",
- "published": "2026-12-01T22:41:33Z",
+ "version": "2.81.0",
+ "file": "releases/CLOSR-update-2.81.0.closr",
+ "sha256": "e895c860f38bd48bdd5a57b33d0155491e391f908713ce76087034e70ff989f4",
+ "size": 3490334,
+ "notes": "EMAILR works more like Outlook: your pinned emails show in a Pinned section (and Pin/Unpin works like Outlook's), conversations group into one row with a count and open as a thread, emails are readable (the email's white page is removed and dark text lightened; broken pictures hidden), a one-row toolbar with Pin, Flag, Read, Archive, Move, Delete, Light view and Open in Outlook, quick actions when you hover a message, Outlook shortcuts (R, Shift+R, F, N, Delete, E, U, arrow keys), and To/Cc/Bcc plus attachments when you write. CLOSR's pop-up notices sit at the bottom in EMAILR so they never cover the buttons.",
+ "published": "2026-12-01T22:51:43Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
