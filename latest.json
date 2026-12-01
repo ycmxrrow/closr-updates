@@ -1,9 +1,9 @@
 {
- "version": "2.77.1",
- "file": "releases/CLOSR-update-2.77.1.closr",
- "sha256": "89833d01a5ff9fc258ab976ac101d172859790c9e4583681b8421b0f331242af",
- "size": 3461977,
- "notes": "TRACKR pings are small dots again at every zoom: their outline is now 1 pixel on screen (it was scaling up with the map into large white rings). Also fixes EMAILR showing over other sections; it now appears only when EMAILR is open.",
- "published": "2026-12-01T21:00:44Z",
+ "version": "2.78.0",
+ "file": "releases/CLOSR-update-2.78.0.closr",
+ "sha256": "17798f77f14825aab127be4bc8071eff02be9abb11022f44934fa2a224f05712",
+ "size": 3464362,
+ "notes": "Emails sent from CLOSR now look like Outlook emails: your own compose font and size (read from an email you sent in Outlook), Outlook's line and paragraph structure, and one blank line before your signature. After any confirmation pop-up, the keyboard comes back to where you were typing (no more being unable to edit after Cancel). TRACKR wheel zoom no longer flashes between notches, and you can zoom in to 64x. EMAILR: every email you open or receive feeds CLOSR's memory (replies to your emails are marked right away, and each account remembers its latest emails), and the CLOSR panel can be hidden for more Outlook room.",
+ "published": "2026-12-01T21:17:28Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
