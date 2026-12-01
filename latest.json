@@ -1,9 +1,9 @@
 {
- "version": "2.79.5",
- "file": "releases/CLOSR-update-2.79.5.closr",
- "sha256": "936bf15d4f27749304430511c06ad106b142fcf5175560de9510f782fb401c51",
- "size": 3479210,
- "notes": "Today is split into Today and Overdue (buttons with counts): Today shows tasks due today, Overdue shows past-due tasks oldest first. Logging a call or sending an email for an account now completes that account's task due today or overdue in Salesforce (priority '!' task first), with an Undo; follow-up tasks you set stay open.",
- "published": "2026-12-01T21:55:08Z",
+ "version": "2.79.6",
+ "file": "releases/CLOSR-update-2.79.6.closr",
+ "sha256": "be9901a3130e6b6e4285614eed2e65cf32c35d78db2ee9fd42f410d863f8050c",
+ "size": 3479228,
+ "notes": "EMAILR uses the whole window: no big title, and the folders, messages and reading pane run edge to edge under the top bar at any window size, with the extra width going to the email you're reading.",
+ "published": "2026-12-01T21:58:04Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
