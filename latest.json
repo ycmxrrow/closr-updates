@@ -1,9 +1,9 @@
 {
- "version": "2.72.7",
- "file": "releases/CLOSR-update-2.72.7.closr",
- "sha256": "96f15e3b10e46b4131b6d19d84195c8b33626be137e811cc68ae561ae7411674",
- "size": 3440007,
- "notes": "Cloud updates moved into Settings: a new Updates section (status, GitHub repository with Connect, GitHub key, private data key) and a Check now button next to Sync now. The version menu keeps Connections and Sync.",
- "published": "2026-12-01T16:41:55Z",
+ "version": "2.72.8",
+ "file": "releases/CLOSR-update-2.72.8.closr",
+ "sha256": "2dfdb2679409227730ba5022b21795a876ca886ff83874d41db6500554a3423f",
+ "size": 3442214,
+ "notes": "TRACKR load details are easier to read at a glance (nothing removed): Right now shows stat tiles for Last seen, To go, ETA (with an inside/late badge) and Next check call; each stop shows a label/value grid (Arrived/Departed as 'Tue 8:14 AM', On time/Late in color, Event and Location updates, PU#/Del#) with readable hours; paperwork is a 2x2 status grid; carrier details (dispatch, truck, trailer) sit in a tidy grid next to the call buttons.",
+ "published": "2026-12-01T16:52:23Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
