@@ -1,9 +1,9 @@
 {
- "version": "2.73.0",
- "file": "releases/CLOSR-update-2.73.0.closr",
- "sha256": "f42726a3a83c14ffe4be9fb51835d1408ce31741a01f7d9d8d28ec9898ca7354",
- "size": 3442948,
- "notes": "TRACKR trucks now drive live: each moving truck is drawn where the driver should be right now (along its road route at its recent speed) and glides forward every few seconds between MacroPoint pings; the last real ping shows as a small dot. Parked trucks stay put.",
- "published": "2026-12-01T16:57:22Z",
+ "version": "2.73.1",
+ "file": "releases/CLOSR-update-2.73.1.closr",
+ "sha256": "c6b09e136fe718fbc72a92c283c68584ce329b68b358dad881257b3a489b4456",
+ "size": 3443090,
+ "notes": "SCANR: buttons now size to their labels so no text is ever cut off (Chatter was clipped); checked at 1180, 1366, 1440 and 1920 px window widths with zero clipped elements.",
+ "published": "2026-12-01T17:01:49Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
