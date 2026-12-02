@@ -1,9 +1,9 @@
 {
- "version": "2.87.0",
- "file": "releases/CLOSR-update-2.87.0.closr",
- "sha256": "6ba5f99dcbcaed5bf20926852b578074586441ee51380c00d2e01a7c6d1df8d4",
- "size": 3514822,
- "notes": "EMAILR: pinned emails now come straight from Exchange the same way Outlook finds them (fixes the 403 note), and a refused request no longer reloads your Outlook sign-in every time, which was slowing EMAILR down.",
- "published": "2026-12-02T17:53:46Z",
+ "version": "2.88.0",
+ "file": "releases/CLOSR-update-2.88.0.closr",
+ "sha256": "dd6ddfa9666c46ad5b30c916a36a30b65e8156c929673c8ef09614d118633b57",
+ "size": 3514921,
+ "notes": "TRACKR: driver ping dots keep the same size while you zoom (they no longer balloon and snap back).",
+ "published": "2026-12-02T17:56:28Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
