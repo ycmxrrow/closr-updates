@@ -1,9 +1,9 @@
 {
- "version": "2.86.0",
- "file": "releases/CLOSR-update-2.86.0.closr",
- "sha256": "b220e788e5c8d9dfc411720598e6f2e39d2c822d04cfb5813d435e88a9dc4578",
- "size": 3512069,
- "notes": "EMAILR: your Outlook signature now shows in every new email, reply and forward as you write (sent once, never doubled). Pinned emails: reads Outlook's pin marker the exact way Outlook sets it, and if Outlook refuses, a yellow note says why instead of showing nothing.",
- "published": "2026-12-02T17:44:25Z",
+ "version": "2.87.0",
+ "file": "releases/CLOSR-update-2.87.0.closr",
+ "sha256": "6ba5f99dcbcaed5bf20926852b578074586441ee51380c00d2e01a7c6d1df8d4",
+ "size": 3514822,
+ "notes": "EMAILR: pinned emails now come straight from Exchange the same way Outlook finds them (fixes the 403 note), and a refused request no longer reloads your Outlook sign-in every time, which was slowing EMAILR down.",
+ "published": "2026-12-02T17:53:46Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
