@@ -1,9 +1,9 @@
 {
- "version": "2.82.0",
- "file": "releases/CLOSR-update-2.82.0.closr",
- "sha256": "9dbd6ee4f7450de36615b5f4fdab27a85b89baf31fce64c602a713e6b7d422c7",
- "size": 3499229,
- "notes": "EMAILR works more like Outlook: drag emails onto folders, Ctrl/Shift-click to select several and act on them together, right-click menu, Focused/Other tabs, Outlook categories, and bold/italic/underline/bullets/links when writing.",
- "published": "2026-12-02T16:29:18Z",
+ "version": "2.83.0",
+ "file": "releases/CLOSR-update-2.83.0.closr",
+ "sha256": "e164972fc87729c124c3fc933c9786bab4631a1935f846694dcb5eedff978788",
+ "size": 3503716,
+ "notes": "EMAILR: reply right in the reading pane (Pop out for a bigger window), Save draft and keep working on drafts, Undo after delete/archive/move, Filter (Unread, Flagged, Has files) and Sort, right-click a folder for Mark all as read / Empty, Ctrl+Enter sends. SCANR: Email button no longer says Email Email.",
+ "published": "2026-12-02T16:58:48Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
