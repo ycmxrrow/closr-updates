@@ -1,9 +1,9 @@
 {
- "version": "2.83.0",
- "file": "releases/CLOSR-update-2.83.0.closr",
- "sha256": "e164972fc87729c124c3fc933c9786bab4631a1935f846694dcb5eedff978788",
- "size": 3503716,
- "notes": "EMAILR: reply right in the reading pane (Pop out for a bigger window), Save draft and keep working on drafts, Undo after delete/archive/move, Filter (Unread, Flagged, Has files) and Sort, right-click a folder for Mark all as read / Empty, Ctrl+Enter sends. SCANR: Email button no longer says Email Email.",
- "published": "2026-12-02T16:58:48Z",
+ "version": "2.84.0",
+ "file": "releases/CLOSR-update-2.84.0.closr",
+ "sha256": "e7f28c25a23a515dff89708554e00a555a11329fac2875ffb7ee89ee4ebb3123",
+ "size": 3509818,
+ "notes": "EMAILR: much faster (opens instantly, emails pre-loaded, new mail within 20s), conversations shown as message cards newest-first with old quoted text folded away, readable dark email bodies, every email in a conversation (including ones you sent) one click away, scrolling loads more, and an 'Every email on its own' view.",
+ "published": "2026-12-02T17:16:00Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
