@@ -1,9 +1,9 @@
 {
- "version": "2.91.0",
- "file": "releases/CLOSR-update-2.91.0.closr",
- "sha256": "0422bcf40e3164400fbfc12d097a268a3ffd0c25699b726c23d12b45831f5767",
- "size": 3521645,
- "notes": "EMAILR: no account bar above emails, no big empty space under emails, 2-line previews, Outlook sign-in waits fixed (a missing piece made every wait for a fresh sign-in fail). My Tasks: separate Today and Overdue tabs, in your calling order (!! / ! first, then EST, CST, MST, PST, then emails). Today page: Today/Overdue tabs removed. Settings: Let Claude look (2 hours).",
- "published": "2026-12-03T16:51:59Z",
+ "version": "2.92.0",
+ "file": "releases/CLOSR-update-2.92.0.closr",
+ "sha256": "39bf66bc7b64b474624cf408b9a9f15229987aef161351be9399bba14362ffd9",
+ "size": 3522158,
+ "notes": "EMAILR: emails from Outlook desktop no longer show up blank (the earlier-messages fold was hiding the whole email), pictures in emails and your signature's logo and icons now load, previews stop at the quoted email and the signature, and Let Claude look takes fresh screenshots.",
+ "published": "2026-12-03T18:33:23Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
