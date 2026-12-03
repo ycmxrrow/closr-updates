@@ -1,9 +1,9 @@
 {
- "version": "2.92.0",
- "file": "releases/CLOSR-update-2.92.0.closr",
- "sha256": "39bf66bc7b64b474624cf408b9a9f15229987aef161351be9399bba14362ffd9",
- "size": 3522158,
- "notes": "EMAILR: emails from Outlook desktop no longer show up blank (the earlier-messages fold was hiding the whole email), pictures in emails and your signature's logo and icons now load, previews stop at the quoted email and the signature, and Let Claude look takes fresh screenshots.",
- "published": "2026-12-03T18:33:23Z",
+ "version": "2.93.0",
+ "file": "releases/CLOSR-update-2.93.0.closr",
+ "sha256": "60eea23a4cc7577445fc136ab654bd094d1b201111f971da3d3c3b3b4953acfe",
+ "size": 3532379,
+ "notes": "EMAILR, more of Outlook: Favorites folders, new/rename/delete folders, date headers (Today, Yesterday, This week...), name suggestions as you type To/Cc/Bcc, Send later and High importance, 5-second Undo send, font size/color/highlight/indent/undo in the editor, attachment cards with PDF and picture preview, a More (...) menu on each email (print, message details, report junk), and Outlook's Ctrl shortcuts.",
+ "published": "2026-12-03T22:42:43Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
