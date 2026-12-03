@@ -1,9 +1,9 @@
 {
- "version": "2.93.2",
- "file": "releases/CLOSR-update-2.93.2.closr",
- "sha256": "9d75e4f6bce4f09817c9adac5acbfec0b28b29b40f23593badad5c71148fdba3",
- "size": 3532696,
- "notes": "Fix: EMAILR's name-suggestion list could stay on screen over SCANR and other screens. Switching screens now closes every open drop-down, and an email you're writing waits out of sight until you come back to EMAILR.",
- "published": "2026-12-03T23:04:49Z",
+ "version": "2.94.0",
+ "file": "releases/CLOSR-update-2.94.0.closr",
+ "sha256": "e7c9d51a209a307aead01ceb64af4afb70410d00485c8a53d68946a3b75d9ad4",
+ "size": 3534703,
+ "notes": "EMAILR look: see-through glass panels over soft color glows, every sender gets their own color (avatar, selection and card), stacked cards with depth, glass menus, pop-ups and composer.",
+ "published": "2026-12-03T23:10:48Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
