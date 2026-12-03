@@ -1,9 +1,9 @@
 {
- "version": "2.88.0",
- "file": "releases/CLOSR-update-2.88.0.closr",
- "sha256": "dd6ddfa9666c46ad5b30c916a36a30b65e8156c929673c8ef09614d118633b57",
- "size": 3514921,
- "notes": "TRACKR: driver ping dots keep the same size while you zoom (they no longer balloon and snap back).",
- "published": "2026-12-02T17:56:28Z",
+ "version": "2.89.0",
+ "file": "releases/CLOSR-update-2.89.0.closr",
+ "sha256": "f6e8062ee6780bbe2a7316dea8743f22ef646f9a72b907e10d2842458324ed16",
+ "size": 3515246,
+ "notes": "SCANR: brand-new loads (Unassigned / Quotes Requested / Quotes Received) now show up within a minute instead of only after a full Scan, and busy minutes no longer drop changed loads.",
+ "published": "2026-12-03T14:09:41Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
