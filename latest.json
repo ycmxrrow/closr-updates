@@ -1,9 +1,9 @@
 {
- "version": "2.89.0",
- "file": "releases/CLOSR-update-2.89.0.closr",
- "sha256": "f6e8062ee6780bbe2a7316dea8743f22ef646f9a72b907e10d2842458324ed16",
- "size": 3515246,
- "notes": "SCANR: brand-new loads (Unassigned / Quotes Requested / Quotes Received) now show up within a minute instead of only after a full Scan, and busy minutes no longer drop changed loads.",
- "published": "2026-12-03T14:09:41Z",
+ "version": "2.90.0",
+ "file": "releases/CLOSR-update-2.90.0.closr",
+ "sha256": "957418bf03aeb941be23b0a2f033ed1721d20dca47b6ed9bf61b0f03096c70a7",
+ "size": 3518662,
+ "notes": "EMAILR + Outlook: one Outlook page now stays open in the background and keeps your sign-in fresh (no more reconnect nags, no more waiting while it reloads), Live Outlook reads your mailbox directly instead of loading Outlook pages, and pinned emails are also read straight off Outlook's own inbox.",
+ "published": "2026-12-03T15:39:01Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
