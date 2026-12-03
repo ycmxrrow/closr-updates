@@ -1,9 +1,9 @@
 {
- "version": "2.93.1",
- "file": "releases/CLOSR-update-2.93.1.closr",
- "sha256": "88b6352b9611e9999ff77fdd2dc3de48f6489bce20928be163a0cd1eb013ec77",
- "size": 3532229,
- "notes": "EMAILR: no blank gap above 'Show earlier messages', cleaner name suggestions.",
- "published": "2026-12-03T22:57:52Z",
+ "version": "2.93.2",
+ "file": "releases/CLOSR-update-2.93.2.closr",
+ "sha256": "9d75e4f6bce4f09817c9adac5acbfec0b28b29b40f23593badad5c71148fdba3",
+ "size": 3532696,
+ "notes": "Fix: EMAILR's name-suggestion list could stay on screen over SCANR and other screens. Switching screens now closes every open drop-down, and an email you're writing waits out of sight until you come back to EMAILR.",
+ "published": "2026-12-03T23:04:49Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
