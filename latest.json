@@ -1,9 +1,9 @@
 {
- "version": "2.94.0",
- "file": "releases/CLOSR-update-2.94.0.closr",
- "sha256": "e7c9d51a209a307aead01ceb64af4afb70410d00485c8a53d68946a3b75d9ad4",
- "size": 3534703,
- "notes": "EMAILR look: see-through glass panels over soft color glows, every sender gets their own color (avatar, selection and card), stacked cards with depth, glass menus, pop-ups and composer.",
- "published": "2026-12-03T23:10:48Z",
+ "version": "2.95.0",
+ "file": "releases/CLOSR-update-2.95.0.closr",
+ "sha256": "01a4502b102523e39bd7dd886c853e4ab55aa031d8031dedabe8c322b7841b53",
+ "size": 3539031,
+ "notes": "EMAILR: emails about a load now wear that load's TRACKR color (colored edge, avatar and a Load chip). CLOSR, My Tasks, NEWBIZ, TRACKR and SCANR get the same glass panels, color glows and layered cards; layouts and buttons unchanged.",
+ "published": "2026-12-03T23:24:03Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
