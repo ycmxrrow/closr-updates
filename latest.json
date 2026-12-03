@@ -1,9 +1,9 @@
 {
- "version": "2.90.0",
- "file": "releases/CLOSR-update-2.90.0.closr",
- "sha256": "957418bf03aeb941be23b0a2f033ed1721d20dca47b6ed9bf61b0f03096c70a7",
- "size": 3518662,
- "notes": "EMAILR + Outlook: one Outlook page now stays open in the background and keeps your sign-in fresh (no more reconnect nags, no more waiting while it reloads), Live Outlook reads your mailbox directly instead of loading Outlook pages, and pinned emails are also read straight off Outlook's own inbox.",
- "published": "2026-12-03T15:39:01Z",
+ "version": "2.91.0",
+ "file": "releases/CLOSR-update-2.91.0.closr",
+ "sha256": "0422bcf40e3164400fbfc12d097a268a3ffd0c25699b726c23d12b45831f5767",
+ "size": 3521645,
+ "notes": "EMAILR: no account bar above emails, no big empty space under emails, 2-line previews, Outlook sign-in waits fixed (a missing piece made every wait for a fresh sign-in fail). My Tasks: separate Today and Overdue tabs, in your calling order (!! / ! first, then EST, CST, MST, PST, then emails). Today page: Today/Overdue tabs removed. Settings: Let Claude look (2 hours).",
+ "published": "2026-12-03T16:51:59Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
