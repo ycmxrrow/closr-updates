@@ -1,9 +1,9 @@
 {
- "version": "2.100.1",
- "file": "releases/CLOSR-update-2.100.1.closr",
- "sha256": "81cf72d1f1ab6d4a5b91b1fedf466d739697abb6edb827db5886276c87238c14",
- "size": 3563242,
- "notes": "Fix: when signed out of Salesforce, the Connect menu was hidden behind the signed-out screen. The top bar now sits above it, and the big Connect Salesforce button starts the sign-in directly.",
- "published": "2026-12-04T19:47:10Z",
+ "version": "2.101.0",
+ "file": "releases/CLOSR-update-2.101.0.closr",
+ "sha256": "34b54e53de5bad8a4fe93b629476e24bba4a528d3046500958b6795b1b8bcd9f",
+ "size": 3570572,
+ "notes": "EMAILR: New email button and \u25be are one clean piece. SPOTR and TRUCKR show their own logos with a green/grey connected light. SPOTR can now take emails from EMAILR (SPOTR 1.43.0), including emails with several loads (pick which to post). When Outlook is signed out EMAILR shows a Sign in to Outlook card and reconnects on its own once you sign in; no more pinned-email error while signed out.",
+ "published": "2026-12-04T21:21:51Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
