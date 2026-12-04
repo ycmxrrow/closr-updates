@@ -1,9 +1,9 @@
 {
- "version": "2.103.0",
- "file": "releases/CLOSR-update-2.103.0.closr",
- "sha256": "71166abe1ec10a777aea66117cb1b20e88117f7e876792681c2895d8d000e4d6",
- "size": 3578430,
- "notes": "Smoother, faster CLOSR: scrolling no longer restyles the whole app on every step; the color glows sit on one fixed layer instead of being repainted while you scroll; frosted blur only on pop-ups and menus (panels keep the same look as solid glass); lighter shadows on long lists; off-screen rows skip drawing; switching screens is instant with a short fade and each screen remembers where you were scrolled; My Tasks list is reused until something changes; SCANR's page helpers run once per frame instead of on every change.",
- "published": "2026-12-04T23:24:55Z",
+ "version": "2.104.0",
+ "file": "releases/CLOSR-update-2.104.0.closr",
+ "sha256": "d66187be7141893432b11cd019919a829e91b7d3ec19250a2ae254625d1ba1fd",
+ "size": 3579837,
+ "notes": "Snappier clicks and menus: CLOSR no longer measures the whole page in the middle of every redraw (scroll spots and text-selection checks now happen once, at paint time), date labels reuse their formatters instead of building thousands per redraw, a tab is no longer drawn twice when you click it, and task \u25be menus close instantly with the action following on the next frame.",
+ "published": "2026-12-04T23:54:08Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
