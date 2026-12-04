@@ -1,9 +1,9 @@
 {
- "version": "2.99.0",
- "file": "releases/CLOSR-update-2.99.0.closr",
- "sha256": "7c1504c379e8de11df57aad0399256b01fee3e7d60ed9f3f291fbb72a652af1a",
- "size": 3561750,
- "notes": "EMAILR: Favorites start empty like Outlook (star next to the folder name adds/removes). New \u25be menu: Mail, Mail from template (My templates), Event (calendar invite), Group, Storyline Post, Newsletter, Document, Spreadsheet, Presentation. Send \u25be: Send, Schedule send, Start mail merge ({First name}/{Name}, one copy each). Reply / Reply all / Forward icons on every email. SCANR: local paperwork AI upgraded to Qwen3-VL 8B; it reads every photo and PDF from email and Chatter in the background and checks type, signature, load number and carrier.",
- "published": "2026-12-04T18:48:23Z",
+ "version": "2.100.0",
+ "file": "releases/CLOSR-update-2.100.0.closr",
+ "sha256": "9c19e7a7879965b19740f55ea35bb7a2ebe9833d1c96d42cf77ec40460d70dd3",
+ "size": 3563124,
+ "notes": "EMAILR: reading-pane toolbar redone in the glass theme (Reply / Reply all / Forward with icons, line icons for pin, flag, read, categorize, archive, move, delete, light view, open in Outlook, all the same size). SPOTR and TRUCKR moved up by the Inbox title.",
+ "published": "2026-12-04T19:00:30Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
