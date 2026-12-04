@@ -1,9 +1,9 @@
 {
- "version": "2.96.0",
- "file": "releases/CLOSR-update-2.96.0.closr",
- "sha256": "11c63a745a8a3c68ea724707a89277cc89a253eb92c4af29512ba26155584e3e",
- "size": 3541013,
- "notes": "EMAILR: Outlook hover actions on every email. Hover a row to get a checkbox over the avatar, Mark read/unread, Flag and Pin next to the time, and a red trash can on the right (with Undo).",
- "published": "2026-12-04T18:15:04Z",
+ "version": "2.97.0",
+ "file": "releases/CLOSR-update-2.97.0.closr",
+ "sha256": "3b2d8f15645cdb3bf5e22c88230dd64e63d4e91a4e83804310eaef0295b26fcc",
+ "size": 3548161,
+ "notes": "EMAILR: pictures attached to an email now show right in the email like Outlook (click to view, hover for download); the viewer has an X and a download icon instead of words. SCANR: on an opened load, BOL / Loaded / POD light up when files exist; hover the word for a small preview of every copy (Chatter and email, PDFs show page 1).",
+ "published": "2026-12-04T18:24:21Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
