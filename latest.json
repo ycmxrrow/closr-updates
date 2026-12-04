@@ -1,9 +1,9 @@
 {
- "version": "2.100.0",
- "file": "releases/CLOSR-update-2.100.0.closr",
- "sha256": "9c19e7a7879965b19740f55ea35bb7a2ebe9833d1c96d42cf77ec40460d70dd3",
- "size": 3563124,
- "notes": "EMAILR: reading-pane toolbar redone in the glass theme (Reply / Reply all / Forward with icons, line icons for pin, flag, read, categorize, archive, move, delete, light view, open in Outlook, all the same size). SPOTR and TRUCKR moved up by the Inbox title.",
- "published": "2026-12-04T19:00:30Z",
+ "version": "2.100.1",
+ "file": "releases/CLOSR-update-2.100.1.closr",
+ "sha256": "81cf72d1f1ab6d4a5b91b1fedf466d739697abb6edb827db5886276c87238c14",
+ "size": 3563242,
+ "notes": "Fix: when signed out of Salesforce, the Connect menu was hidden behind the signed-out screen. The top bar now sits above it, and the big Connect Salesforce button starts the sign-in directly.",
+ "published": "2026-12-04T19:47:10Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
