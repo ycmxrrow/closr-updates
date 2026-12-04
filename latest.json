@@ -1,9 +1,9 @@
 {
- "version": "2.102.0",
- "file": "releases/CLOSR-update-2.102.0.closr",
- "sha256": "2c45b481141baa533636748fb27cb35f25d7eaa6eaf78961f67978ce0fa66352",
- "size": 3575820,
- "notes": "SCANR previews fixed: Chatter files were blocked by SCANR's bridge (now allowed), mislabeled email photos are recognised by their real format, iPhone HEIC and fax TIFF pictures are converted. Bigger, cleaner hover pop-up (loads in the background when you open a load), click any file for a full-size viewer with arrows, PDF pages and Open in Chatter / email. The local AI re-reads the files it couldn't open before.",
- "published": "2026-12-04T22:46:48Z",
+ "version": "2.103.0",
+ "file": "releases/CLOSR-update-2.103.0.closr",
+ "sha256": "71166abe1ec10a777aea66117cb1b20e88117f7e876792681c2895d8d000e4d6",
+ "size": 3578430,
+ "notes": "Smoother, faster CLOSR: scrolling no longer restyles the whole app on every step; the color glows sit on one fixed layer instead of being repainted while you scroll; frosted blur only on pop-ups and menus (panels keep the same look as solid glass); lighter shadows on long lists; off-screen rows skip drawing; switching screens is instant with a short fade and each screen remembers where you were scrolled; My Tasks list is reused until something changes; SCANR's page helpers run once per frame instead of on every change.",
+ "published": "2026-12-04T23:24:55Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
