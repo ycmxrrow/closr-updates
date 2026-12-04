@@ -1,9 +1,9 @@
 {
- "version": "2.101.0",
- "file": "releases/CLOSR-update-2.101.0.closr",
- "sha256": "34b54e53de5bad8a4fe93b629476e24bba4a528d3046500958b6795b1b8bcd9f",
- "size": 3570572,
- "notes": "EMAILR: New email button and \u25be are one clean piece. SPOTR and TRUCKR show their own logos with a green/grey connected light. SPOTR can now take emails from EMAILR (SPOTR 1.43.0), including emails with several loads (pick which to post). When Outlook is signed out EMAILR shows a Sign in to Outlook card and reconnects on its own once you sign in; no more pinned-email error while signed out.",
- "published": "2026-12-04T21:21:51Z",
+ "version": "2.102.0",
+ "file": "releases/CLOSR-update-2.102.0.closr",
+ "sha256": "2c45b481141baa533636748fb27cb35f25d7eaa6eaf78961f67978ce0fa66352",
+ "size": 3575820,
+ "notes": "SCANR previews fixed: Chatter files were blocked by SCANR's bridge (now allowed), mislabeled email photos are recognised by their real format, iPhone HEIC and fax TIFF pictures are converted. Bigger, cleaner hover pop-up (loads in the background when you open a load), click any file for a full-size viewer with arrows, PDF pages and Open in Chatter / email. The local AI re-reads the files it couldn't open before.",
+ "published": "2026-12-04T22:46:48Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
