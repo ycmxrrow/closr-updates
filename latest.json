@@ -1,9 +1,9 @@
 {
- "version": "2.95.0",
- "file": "releases/CLOSR-update-2.95.0.closr",
- "sha256": "01a4502b102523e39bd7dd886c853e4ab55aa031d8031dedabe8c322b7841b53",
- "size": 3539031,
- "notes": "EMAILR: emails about a load now wear that load's TRACKR color (colored edge, avatar and a Load chip). CLOSR, My Tasks, NEWBIZ, TRACKR and SCANR get the same glass panels, color glows and layered cards; layouts and buttons unchanged.",
- "published": "2026-12-03T23:24:03Z",
+ "version": "2.96.0",
+ "file": "releases/CLOSR-update-2.96.0.closr",
+ "sha256": "11c63a745a8a3c68ea724707a89277cc89a253eb92c4af29512ba26155584e3e",
+ "size": 3541013,
+ "notes": "EMAILR: Outlook hover actions on every email. Hover a row to get a checkbox over the avatar, Mark read/unread, Flag and Pin next to the time, and a red trash can on the right (with Undo).",
+ "published": "2026-12-04T18:15:04Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
