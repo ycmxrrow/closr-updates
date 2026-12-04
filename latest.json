@@ -1,9 +1,9 @@
 {
- "version": "2.97.0",
- "file": "releases/CLOSR-update-2.97.0.closr",
- "sha256": "3b2d8f15645cdb3bf5e22c88230dd64e63d4e91a4e83804310eaef0295b26fcc",
- "size": 3548161,
- "notes": "EMAILR: pictures attached to an email now show right in the email like Outlook (click to view, hover for download); the viewer has an X and a download icon instead of words. SCANR: on an opened load, BOL / Loaded / POD light up when files exist; hover the word for a small preview of every copy (Chatter and email, PDFs show page 1).",
- "published": "2026-12-04T18:24:21Z",
+ "version": "2.98.0",
+ "file": "releases/CLOSR-update-2.98.0.closr",
+ "sha256": "1736e3b0913873469ce52a317c6aa50bbdbfe7a48e4ffbec3a25ce481a9dedac",
+ "size": 3549706,
+ "notes": "SCANR: hover previews now open PDFs from Chatter (page 1 drawn from the file itself) as well as photos. Carrier swaps: SCANR reads when the carrier changed and ignores Chatter uploads and emails from a carrier that fell off the load (e.g. Load-131484: Platinum and Meteor no longer count, only KZM).",
+ "published": "2026-12-04T18:31:06Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
