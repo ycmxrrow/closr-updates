@@ -1,9 +1,9 @@
 {
- "version": "2.98.0",
- "file": "releases/CLOSR-update-2.98.0.closr",
- "sha256": "1736e3b0913873469ce52a317c6aa50bbdbfe7a48e4ffbec3a25ce481a9dedac",
- "size": 3549706,
- "notes": "SCANR: hover previews now open PDFs from Chatter (page 1 drawn from the file itself) as well as photos. Carrier swaps: SCANR reads when the carrier changed and ignores Chatter uploads and emails from a carrier that fell off the load (e.g. Load-131484: Platinum and Meteor no longer count, only KZM).",
- "published": "2026-12-04T18:31:06Z",
+ "version": "2.99.0",
+ "file": "releases/CLOSR-update-2.99.0.closr",
+ "sha256": "7c1504c379e8de11df57aad0399256b01fee3e7d60ed9f3f291fbb72a652af1a",
+ "size": 3561750,
+ "notes": "EMAILR: Favorites start empty like Outlook (star next to the folder name adds/removes). New \u25be menu: Mail, Mail from template (My templates), Event (calendar invite), Group, Storyline Post, Newsletter, Document, Spreadsheet, Presentation. Send \u25be: Send, Schedule send, Start mail merge ({First name}/{Name}, one copy each). Reply / Reply all / Forward icons on every email. SCANR: local paperwork AI upgraded to Qwen3-VL 8B; it reads every photo and PDF from email and Chatter in the background and checks type, signature, load number and carrier.",
+ "published": "2026-12-04T18:48:23Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
