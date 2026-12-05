@@ -1,9 +1,9 @@
 {
- "version": "2.107.1",
- "file": "releases/CLOSR-update-2.107.1.closr",
- "sha256": "6aea38a0bdaa4adf58329ec34f94d730ec8cf20fcd99347015d82c484b6a5815",
- "size": 3603619,
- "notes": "Top bar tabs stay dead-center (the route strip was pushing them aside). Route strip is compact again and the green ETA is back. Ideas opens on every page. ClosingBot lines up. TRACKR load cards are about 40% smaller with a plain load number. Map camera glides smoothly when you pick a load.",
- "published": "2026-12-05T01:07:08Z",
+ "version": "2.107.2",
+ "file": "releases/CLOSR-update-2.107.2.closr",
+ "sha256": "2f25382a1540268149c80693c2f14991a0669f48bbe4606589c2920e21a101f3",
+ "size": 3603837,
+ "notes": "SPOTR and TRUCKR connect again: Chrome sends no Origin on an extension's GET, so CLOSR's bridge was turning them away. TRACKR opens already framed on your moving loads (no jump), and the camera glide no longer drifts off-center.",
+ "published": "2026-12-05T01:19:16Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
