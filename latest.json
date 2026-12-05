@@ -1,9 +1,9 @@
 {
- "version": "2.104.1",
- "file": "releases/CLOSR-update-2.104.1.closr",
- "sha256": "37f59a044765662a92be470b7a57f33ee58401d026f4554a076081811e8209aa",
- "size": 3579884,
- "notes": "SCANR previews: the same photo sent in more than one email now shows once, and if one copy can't be opened SCANR uses another, so the empty No preview boxes go away. BOL / LOADED / POD are now plain highlighted words (no box). The AI no longer shows could not read; it retries those files on its own.",
- "published": "2026-12-05T00:10:03Z",
+ "version": "2.104.2",
+ "file": "releases/CLOSR-update-2.104.2.closr",
+ "sha256": "608f73ca665d25eab186a202aad56d0ef15e07e70ac0ba701008cc623d022b12",
+ "size": 3581769,
+ "notes": "SCANR toolbar cleaned up: one panel, one font, one size and one shape. Loads / Ready for billing / Team performance on the left with Shipped and Sort on the right; status buttons and customer picker on the second line; a small one-line key underneath.",
+ "published": "2026-12-05T00:13:03Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
