@@ -1,9 +1,9 @@
 {
- "version": "2.107.9",
- "file": "releases/CLOSR-update-2.107.9.closr",
- "sha256": "f690d3df9bc489a2fb5bd5f6e8c0177052931b379375dcabee766bbfb076e6cd",
- "size": 3628268,
- "notes": "Restart button: no more ring. Track Match accuracy: matches the property the truck is standing inside, cross-checks the address, catches trucks sitting still at a dock, never counts truck stops/parking/homes/carrier yards, follows trucks for the full 7-day tracking window, Satellite button to verify. Unified: Track Match uses NEWBIZ's discovered companies, and Track Match finds show up in Find leads with the same Next move. ClosingBot brief compacted.",
- "published": "2026-12-05T17:13:12Z",
+ "version": "2.108.0",
+ "file": "releases/CLOSR-update-2.108.0.closr",
+ "sha256": "3aef55c563bafebd807cecef4ff4c9349fd2fd7ff326a77305f5eaf71e17b3d6",
+ "size": 3634992,
+ "notes": "Every location of your accounts: CLOSR reads each account's website (locations, facilities, contact pages) plus NEWBIZ data and puts their plants, warehouses and offices on the account map. Mini map no longer cut off. Emails open without the black/white flash and read like Outlook (system font, no gaps). Hover preview shows much more. Track Match past-load scan only checks new loads after the first pass.",
+ "published": "2026-12-05T17:24:34Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
