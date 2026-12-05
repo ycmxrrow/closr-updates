@@ -1,9 +1,9 @@
 {
- "version": "2.107.8",
- "file": "releases/CLOSR-update-2.107.8.closr",
- "sha256": "4a782ed7cea76c91779ad4be654c7b7da7b0020639e25f1b7e1a3687e58b7832",
- "size": 3623124,
- "notes": "Track Match keeps quietly following delivered trucks while their tracking keeps reporting (up to 3 days), even after the load leaves TRACKR. New: rescans every past delivery (all ~490 loads) from Salesforce's location history in the background, with progress in the Track Match tab and one bell note when done.",
- "published": "2026-12-05T17:01:21Z",
+ "version": "2.107.9",
+ "file": "releases/CLOSR-update-2.107.9.closr",
+ "sha256": "f690d3df9bc489a2fb5bd5f6e8c0177052931b379375dcabee766bbfb076e6cd",
+ "size": 3628268,
+ "notes": "Restart button: no more ring. Track Match accuracy: matches the property the truck is standing inside, cross-checks the address, catches trucks sitting still at a dock, never counts truck stops/parking/homes/carrier yards, follows trucks for the full 7-day tracking window, Satellite button to verify. Unified: Track Match uses NEWBIZ's discovered companies, and Track Match finds show up in Find leads with the same Next move. ClosingBot brief compacted.",
+ "published": "2026-12-05T17:13:12Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
