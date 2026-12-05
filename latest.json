@@ -1,9 +1,9 @@
 {
- "version": "2.105.0",
- "file": "releases/CLOSR-update-2.105.0.closr",
- "sha256": "d53842a2e17f9f40f08a97317180bd6fafcbbde22ededd7b2c4b77e5d864e567",
- "size": 3589427,
- "notes": "ClosingBot revamped: robot icon button in the top bar, glass panel with icon buttons (Today, New roadmap, My plans, Close), no AI picker (instant CLOSR answers, free AI on this computer for open questions), and a Today at a glance card (replies waiting, overdue Hot/Warm, loads moving/late, gone quiet, who to call first). PODBOT removed from SCANR. Top bar never overlaps on smaller windows (tabs step aside, update note shortens). Stat tiles stay on one row. TRACKR cards: chrome load number, company with logo, pickup to delivery strip, live location + ETA box. SCANR toolbar gets a search box.",
- "published": "2026-12-05T00:26:59Z",
+ "version": "2.106.0",
+ "file": "releases/CLOSR-update-2.106.0.closr",
+ "sha256": "41b01ffa780b28180960e86737b6998c7aea8708a48216fb9da44515a2e8df8f",
+ "size": 3596615,
+ "notes": "Daily brief in ClosingBot (shipments running late, needing a truck, check calls, delivering/picking up today, paperwork to chase, who to call, customers shipping with you now) with a once-a-day bell note. EMAILR: hover an email to peek at it, faint TRACKR map behind EMAILR, rows no longer cut off by the scroll bar, easier-to-read previews.",
+ "published": "2026-12-05T00:35:23Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
