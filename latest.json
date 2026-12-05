@@ -1,9 +1,9 @@
 {
- "version": "2.107.0",
- "file": "releases/CLOSR-update-2.107.0.closr",
- "sha256": "416bd8b6397fcfc0c3d8e1b7d91db8e54afcec23960d406cf47cdc467c22fae8",
- "size": 3601364,
- "notes": "Hero revamp: tighter command-deck header, slim Progress/Next readouts, one-line pipeline heat, short number-first stat tiles, faint grid. Top bar centered with a ticker strip, flatter ClosingBot button, Ideas moved to the top bar. New roadmap is now 2 fields. Account pages in glass with company logos.",
- "published": "2026-12-05T00:48:41Z",
+ "version": "2.107.1",
+ "file": "releases/CLOSR-update-2.107.1.closr",
+ "sha256": "6aea38a0bdaa4adf58329ec34f94d730ec8cf20fcd99347015d82c484b6a5815",
+ "size": 3603619,
+ "notes": "Top bar tabs stay dead-center (the route strip was pushing them aside). Route strip is compact again and the green ETA is back. Ideas opens on every page. ClosingBot lines up. TRACKR load cards are about 40% smaller with a plain load number. Map camera glides smoothly when you pick a load.",
+ "published": "2026-12-05T01:07:08Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
