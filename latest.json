@@ -1,9 +1,9 @@
 {
- "version": "2.107.2",
- "file": "releases/CLOSR-update-2.107.2.closr",
- "sha256": "2f25382a1540268149c80693c2f14991a0669f48bbe4606589c2920e21a101f3",
- "size": 3603837,
- "notes": "SPOTR and TRUCKR connect again: Chrome sends no Origin on an extension's GET, so CLOSR's bridge was turning them away. TRACKR opens already framed on your moving loads (no jump), and the camera glide no longer drifts off-center.",
- "published": "2026-12-05T01:19:16Z",
+ "version": "2.107.4",
+ "file": "releases/CLOSR-update-2.107.4.closr",
+ "sha256": "93eb235e20d62ae7d75fa379478e68ec2eb9a2cb0ca4696b7a89e199077b8bb2",
+ "size": 3608912,
+ "notes": "Account page: one clean header (duplicate info removed), a mini map with a ping where they are, one slim action row with the stage bar, tighter contacts. New tinted holo-glass look on the account page and the account side panel (Play call, patterns, needs, roadmap, notes), compacted. SCANR uses the normal arrow cursor.",
+ "published": "2026-12-05T01:35:02Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
