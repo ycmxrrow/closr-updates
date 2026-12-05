@@ -1,9 +1,9 @@
 {
- "version": "2.106.0",
- "file": "releases/CLOSR-update-2.106.0.closr",
- "sha256": "41b01ffa780b28180960e86737b6998c7aea8708a48216fb9da44515a2e8df8f",
- "size": 3596615,
- "notes": "Daily brief in ClosingBot (shipments running late, needing a truck, check calls, delivering/picking up today, paperwork to chase, who to call, customers shipping with you now) with a once-a-day bell note. EMAILR: hover an email to peek at it, faint TRACKR map behind EMAILR, rows no longer cut off by the scroll bar, easier-to-read previews.",
- "published": "2026-12-05T00:35:23Z",
+ "version": "2.107.0",
+ "file": "releases/CLOSR-update-2.107.0.closr",
+ "sha256": "416bd8b6397fcfc0c3d8e1b7d91db8e54afcec23960d406cf47cdc467c22fae8",
+ "size": 3601364,
+ "notes": "Hero revamp: tighter command-deck header, slim Progress/Next readouts, one-line pipeline heat, short number-first stat tiles, faint grid. Top bar centered with a ticker strip, flatter ClosingBot button, Ideas moved to the top bar. New roadmap is now 2 fields. Account pages in glass with company logos.",
+ "published": "2026-12-05T00:48:41Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
