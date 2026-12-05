@@ -1,9 +1,9 @@
 {
- "version": "2.107.6",
- "file": "releases/CLOSR-update-2.107.6.closr",
- "sha256": "9e82d2d507946012f4721650d8a58c1b7b1ac3768bfc14a07bed56139a5f68ca",
- "size": 3614730,
- "notes": "Account header in two rows so details never get squeezed (Previous/Next on top, full details + map below); map blends in with no frame. Quieter borders across CLOSR. Alerts go to the bell only (it rings). Hi-Scores is an arcade board. NEWBIZ: Pipeline and Find leads are one page, Today's list is compact, Won box removed.",
- "published": "2026-12-05T16:41:42Z",
+ "version": "2.107.7",
+ "file": "releases/CLOSR-update-2.107.7.closr",
+ "sha256": "c8473e03571c2c369be2ef66a836386e77f6ba77d437d7f2cf4aa2070cf422c5",
+ "size": 3619715,
+ "notes": "Find leads revamp: searches every state in your freight footprint (up to 18, in the background, weekly), adds EPA plant records and more OpenStreetMap categories (metal shops, sawmills, lumber yards, wholesalers), region dropdown shows counts. Each company gets a clear Next move: find the buyer, put it in Salesforce, call with the opener. Track Match now watches every tracked load and catches long stops before pickup and after delivery.",
+ "published": "2026-12-05T16:52:32Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
