@@ -1,9 +1,9 @@
 {
- "version": "2.107.5",
- "file": "releases/CLOSR-update-2.107.5.closr",
- "sha256": "29e86d6effd367020cd6326d8b8cf6cf593493bab86688e1714384ade4c2a08b",
- "size": 3609949,
- "notes": "Holo glass on every CLOSR and NEWBIZ card (Today focus, task/who/snapshot columns, coach, side-panel stats, NEWBIZ boxes). Up next is one compact line per account; Done today shows a friendly empty state.",
- "published": "2026-12-05T15:10:09Z",
+ "version": "2.107.6",
+ "file": "releases/CLOSR-update-2.107.6.closr",
+ "sha256": "9e82d2d507946012f4721650d8a58c1b7b1ac3768bfc14a07bed56139a5f68ca",
+ "size": 3614730,
+ "notes": "Account header in two rows so details never get squeezed (Previous/Next on top, full details + map below); map blends in with no frame. Quieter borders across CLOSR. Alerts go to the bell only (it rings). Hi-Scores is an arcade board. NEWBIZ: Pipeline and Find leads are one page, Today's list is compact, Won box removed.",
+ "published": "2026-12-05T16:41:42Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
