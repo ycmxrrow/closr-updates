@@ -1,9 +1,9 @@
 {
- "version": "2.108.34",
- "file": "releases/CLOSR-update-2.108.34.closr",
- "sha256": "40f4a975267b435d8dcf63f35166796fc69c61ac30435c8e30f0cfdd8005617f",
- "size": 3667293,
- "notes": "EMAILR load bubble: smaller and cleaner, stays visible while you hover, and the time is never pushed off (long sender names shorten instead).",
- "published": "2026-12-07T20:57:47Z",
+ "version": "2.108.35",
+ "file": "releases/CLOSR-update-2.108.35.closr",
+ "sha256": "cc2347e62e2f08b4912699fc1b389d5ea02ef55b0155e4af30088c5456a1d3dc",
+ "size": 3667298,
+ "notes": "EMAILR: load bubble sits right after the sender's name.",
+ "published": "2026-12-07T21:10:01Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
