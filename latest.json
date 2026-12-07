@@ -1,9 +1,9 @@
 {
- "version": "2.108.32",
- "file": "releases/CLOSR-update-2.108.32.closr",
- "sha256": "dae54aed2ce542e68144dee01a0b18f3bf51a07a8eba3f5c63873301d1c70447",
- "size": 3666102,
- "notes": "CLOSR button always lands on the top account in your Today queue. Mac menu bar: new see-through CLOSR icon that macOS tints like its own icons.",
- "published": "2026-12-07T20:02:37Z",
+ "version": "2.108.33",
+ "file": "releases/CLOSR-update-2.108.33.closr",
+ "sha256": "5d5b5a7a1b770148328132fc32d2d9f73a4ac5143ef1bfc1f0e6b9cf2d9667b2",
+ "size": 3667163,
+ "notes": "Every account profile now has the Account snapshot (same as the Today card: website, phone, HQ, lead status, last conversation, calls, emails, open tasks, verdict). The profile's lower sections (company size, Salesforce entries, patterns, needs, email history, roadmap) get the glass look.",
+ "published": "2026-12-07T20:06:37Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
