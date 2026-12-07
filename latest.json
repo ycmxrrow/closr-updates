@@ -1,9 +1,9 @@
 {
- "version": "2.108.30",
- "file": "releases/CLOSR-update-2.108.30.closr",
- "sha256": "3e1bba2d8c8667c5590b365cac8098373f7f1a39b9f81d2c3fd890fc5d68199d",
- "size": 3663901,
- "notes": "Account activity: if nothing happened in the last 3 months, the latest 5 activities show instead of an empty list.",
- "published": "2026-12-07T19:58:18Z",
+ "version": "2.108.31",
+ "file": "releases/CLOSR-update-2.108.31.closr",
+ "sha256": "892a339ab56d57edf2babf01b70bbb03aa78b063262b5a3b861cc657456fd64d",
+ "size": 3664419,
+ "notes": "Track Match: Possible matches and Already in Salesforce stay open (and the list keeps your place) while the scan updates in the background.",
+ "published": "2026-12-07T20:00:44Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
