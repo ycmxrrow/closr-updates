@@ -1,9 +1,9 @@
 {
- "version": "2.108.6",
- "file": "releases/CLOSR-update-2.108.6.closr",
- "sha256": "cfd6806ca4813c45be193a6cde25e79de0d5c5e56d8225fc390453e78dff5c0d",
- "size": 3644073,
- "notes": "Track Match: reads map servers that answer in XML, and keeps going on the address lookup when the map servers are down. ClosingBot: weekly recap (bell on Monday, calendar button, or ask 'week recap'): last week's loads and profit vs the week before, new leads, Track Match finds, Hot/Warm accounts going cold, who to call first.",
- "published": "2026-12-07T15:18:39Z",
+ "version": "2.108.7",
+ "file": "releases/CLOSR-update-2.108.7.closr",
+ "sha256": "c7251a3b9a40520759cd8d0349ffafdfd0df1a43f1ad611485b3b964b6d5a5c3",
+ "size": 3644681,
+ "notes": "Track Match scan: progress saves and shows after every load (with the load it's on), slow or failing map servers are skipped for 10 minutes and each try is capped at 15 s, so the scan can't stall. Track Match cards: compact buttons, nothing cut off, cards fill the row.",
+ "published": "2026-12-07T15:34:51Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
