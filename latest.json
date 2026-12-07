@@ -1,9 +1,9 @@
 {
- "version": "2.108.19",
- "file": "releases/CLOSR-update-2.108.19.closr",
- "sha256": "fb9dd2787db8cf9a3a862aa05ac7ed53ed0e8f3d9215d9724ecc0feba142683a",
- "size": 3657253,
- "notes": "TRACKR: no 'two trucks' warning after a new driver phone is sent for tracking; follows the new phone. EMAILR: minimizing/opening an email folds it in place with no flash.",
- "published": "2026-12-07T16:50:59Z",
+ "version": "2.108.20",
+ "file": "releases/CLOSR-update-2.108.20.closr",
+ "sha256": "eec2cc691f3a885f08dfe54ce2c9e7723a7198f01da462dabc406a4a3b0a2951",
+ "size": 3657883,
+ "notes": "EMAILR reading toolbar no longer gets squashed when an email is open; every icon button has its name and its own color.",
+ "published": "2026-12-07T16:52:57Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
