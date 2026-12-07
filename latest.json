@@ -1,9 +1,9 @@
 {
- "version": "2.108.0",
- "file": "releases/CLOSR-update-2.108.0.closr",
- "sha256": "3aef55c563bafebd807cecef4ff4c9349fd2fd7ff326a77305f5eaf71e17b3d6",
- "size": 3634992,
- "notes": "Every location of your accounts: CLOSR reads each account's website (locations, facilities, contact pages) plus NEWBIZ data and puts their plants, warehouses and offices on the account map. Mini map no longer cut off. Emails open without the black/white flash and read like Outlook (system font, no gaps). Hover preview shows much more. Track Match past-load scan only checks new loads after the first pass.",
- "published": "2026-12-05T17:24:34Z",
+ "version": "2.108.1",
+ "file": "releases/CLOSR-update-2.108.1.closr",
+ "sha256": "5400cf4bf68c15830047c23820f0fe920e58d14c8359944ea5b88f4fa8d5e72e",
+ "size": 3636487,
+ "notes": "Track Match: skips stops at your own shippers/receivers, looks each spot up once (much faster), shows what happened to every stop, and reruns the past-delivery scan once with the fixes. TRACKR cards: company name on its own line (never covered), dates in normal case (Mon, Dec 7).",
+ "published": "2026-12-07T13:14:53Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
