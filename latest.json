@@ -1,9 +1,9 @@
 {
- "version": "2.108.27",
- "file": "releases/CLOSR-update-2.108.27.closr",
- "sha256": "3b232fe3dfff15c2d4116f05c15a237c783fc7b76dbe68b04aff669ada317284",
- "size": 3663669,
- "notes": "Track Match: companies already in Salesforce move to their own 'Already in Salesforce' section (not counted or alerted as new leads). SCANR: photos titled 'cargo' count as loaded pics; a load you have open stays on screen while its paperwork arrives.",
- "published": "2026-12-07T19:51:59Z",
+ "version": "2.108.28",
+ "file": "releases/CLOSR-update-2.108.28.closr",
+ "sha256": "d0675ed6fe1844e188d78e1f289ce8f501be5ea5ce3b313dbdb957fd5e4f16e8",
+ "size": 3663784,
+ "notes": "SCANR fix: the load checker crashed on every load after a recent change, so loads stopped updating and vanished when clicked. Fixed and checked against real loads 132745 and 132918 (BOL and loaded pics now show received). Previous/next account names larger and bolder.",
+ "published": "2026-12-07T19:55:50Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
