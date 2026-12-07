@@ -1,9 +1,9 @@
 {
- "version": "2.108.1",
- "file": "releases/CLOSR-update-2.108.1.closr",
- "sha256": "5400cf4bf68c15830047c23820f0fe920e58d14c8359944ea5b88f4fa8d5e72e",
- "size": 3636487,
- "notes": "Track Match: skips stops at your own shippers/receivers, looks each spot up once (much faster), shows what happened to every stop, and reruns the past-delivery scan once with the fixes. TRACKR cards: company name on its own line (never covered), dates in normal case (Mon, Dec 7).",
- "published": "2026-12-07T13:14:53Z",
+ "version": "2.108.2",
+ "file": "releases/CLOSR-update-2.108.2.closr",
+ "sha256": "c66edbf4ffd4cdc223acf54739a2e5e3211845eb5a211d3bbf6391abe08a2144",
+ "size": 3637111,
+ "notes": "TRACKR: no more giant straight lines. A stalled routing server could freeze road routes; every outside request now times out and retries. Moving trucks without a road route show only their driven path and road ahead; planned guesses are a faint hint. Map legend no longer cut off.",
+ "published": "2026-12-07T13:21:56Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
