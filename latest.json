@@ -1,9 +1,9 @@
 {
- "version": "2.108.35",
- "file": "releases/CLOSR-update-2.108.35.closr",
- "sha256": "cc2347e62e2f08b4912699fc1b389d5ea02ef55b0155e4af30088c5456a1d3dc",
- "size": 3667298,
- "notes": "EMAILR: load bubble sits right after the sender's name.",
- "published": "2026-12-07T21:10:01Z",
+ "version": "2.108.36",
+ "file": "releases/CLOSR-update-2.108.36.closr",
+ "sha256": "6082d45088d3c6bc383ff2a08eb639ca7191b6403816982960d4706e84624486",
+ "size": 3667460,
+ "notes": "EMAILR: load bubble now really sits right after the sender's name, hovered or not.",
+ "published": "2026-12-07T21:22:10Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
