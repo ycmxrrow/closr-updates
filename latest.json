@@ -1,9 +1,9 @@
 {
- "version": "2.108.10",
- "file": "releases/CLOSR-update-2.108.10.closr",
- "sha256": "4e4fbaf8b122f307665a43adcda19d11b6af5a8cecbccec5cd088cad17f33d85",
- "size": 3648803,
- "notes": "Account page: company details packed tight (label over value, box sized to what's in it) instead of stretched across the whole width.",
- "published": "2026-12-07T16:22:53Z",
+ "version": "2.108.11",
+ "file": "releases/CLOSR-update-2.108.11.closr",
+ "sha256": "26b686f670d414cb5172192da73e1f03178a4d49739d4e645e60ad61545876b7",
+ "size": 3648891,
+ "notes": "Account email box: first line (Hi Larry,) no longer cut off at the top.",
+ "published": "2026-12-07T16:23:48Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
