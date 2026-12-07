@@ -1,9 +1,9 @@
 {
- "version": "2.108.29",
- "file": "releases/CLOSR-update-2.108.29.closr",
- "sha256": "9244d7f73984b0eb19ab22d69e108631d5285df8bfc2b0343d8cb75dd7020688",
- "size": 3663791,
- "notes": "Account snapshot fix: when an account had no details stored locally, the Salesforce lookup came back but the profile never redrew, so the snapshot stayed missing. It now fills in a moment after opening.",
- "published": "2026-12-07T19:57:06Z",
+ "version": "2.108.30",
+ "file": "releases/CLOSR-update-2.108.30.closr",
+ "sha256": "3e1bba2d8c8667c5590b365cac8098373f7f1a39b9f81d2c3fd890fc5d68199d",
+ "size": 3663901,
+ "notes": "Account activity: if nothing happened in the last 3 months, the latest 5 activities show instead of an empty list.",
+ "published": "2026-12-07T19:58:18Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
