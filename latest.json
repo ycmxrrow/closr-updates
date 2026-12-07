@@ -1,9 +1,9 @@
 {
- "version": "2.108.31",
- "file": "releases/CLOSR-update-2.108.31.closr",
- "sha256": "892a339ab56d57edf2babf01b70bbb03aa78b063262b5a3b861cc657456fd64d",
- "size": 3664419,
- "notes": "Track Match: Possible matches and Already in Salesforce stay open (and the list keeps your place) while the scan updates in the background.",
- "published": "2026-12-07T20:00:44Z",
+ "version": "2.108.32",
+ "file": "releases/CLOSR-update-2.108.32.closr",
+ "sha256": "dae54aed2ce542e68144dee01a0b18f3bf51a07a8eba3f5c63873301d1c70447",
+ "size": 3666102,
+ "notes": "CLOSR button always lands on the top account in your Today queue. Mac menu bar: new see-through CLOSR icon that macOS tints like its own icons.",
+ "published": "2026-12-07T20:02:37Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
