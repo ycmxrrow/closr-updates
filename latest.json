@@ -1,9 +1,9 @@
 {
- "version": "2.108.13",
- "file": "releases/CLOSR-update-2.108.13.closr",
- "sha256": "f614038b2562c592721bd2ea862cd7d3889757a8830b1ee482dae26e38e77b27",
- "size": 3652466,
- "notes": "Account header streamlined: details in one tight row, locations as compact clickable chips (10 shown, Show all for the rest). EMAILR: clicking a thread opens its most recent email.",
- "published": "2026-12-07T16:35:29Z",
+ "version": "2.108.14",
+ "file": "releases/CLOSR-update-2.108.14.closr",
+ "sha256": "def37770c8c6918cb94b29ec6076e659ccf832bfe135a954b8c72c72fed2db2b",
+ "size": 3653264,
+ "notes": "Account header: Next account is now a matching tile beside the details, map on the right; duplicate locations (same building written two ways) merged.",
+ "published": "2026-12-07T16:39:48Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
