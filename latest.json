@@ -1,9 +1,9 @@
 {
- "version": "2.108.26",
- "file": "releases/CLOSR-update-2.108.26.closr",
- "sha256": "34332c91de941219cead98903a4e81bac6edeaed29f7d42134d4a33f22b6d9c1",
- "size": 3663091,
- "notes": "SCANR: tab buttons stay round when selected (Team performance was turning square).",
- "published": "2026-12-07T19:48:59Z",
+ "version": "2.108.27",
+ "file": "releases/CLOSR-update-2.108.27.closr",
+ "sha256": "3b232fe3dfff15c2d4116f05c15a237c783fc7b76dbe68b04aff669ada317284",
+ "size": 3663669,
+ "notes": "Track Match: companies already in Salesforce move to their own 'Already in Salesforce' section (not counted or alerted as new leads). SCANR: photos titled 'cargo' count as loaded pics; a load you have open stays on screen while its paperwork arrives.",
+ "published": "2026-12-07T19:51:59Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
