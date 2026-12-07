@@ -1,9 +1,9 @@
 {
- "version": "2.108.20",
- "file": "releases/CLOSR-update-2.108.20.closr",
- "sha256": "eec2cc691f3a885f08dfe54ce2c9e7723a7198f01da462dabc406a4a3b0a2951",
- "size": 3657883,
- "notes": "EMAILR reading toolbar no longer gets squashed when an email is open; every icon button has its name and its own color.",
- "published": "2026-12-07T16:52:57Z",
+ "version": "2.108.21",
+ "file": "releases/CLOSR-update-2.108.21.closr",
+ "sha256": "eb0a00abd1cb463dfaa2536418c0ebb102789355fdf7049f17972f7c97595df0",
+ "size": 3657988,
+ "notes": "EMAILR: hovering an email no longer stacks the delete button on top of the attachment/pin marks.",
+ "published": "2026-12-07T16:53:51Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
