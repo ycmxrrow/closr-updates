@@ -1,9 +1,9 @@
 {
- "version": "2.108.11",
- "file": "releases/CLOSR-update-2.108.11.closr",
- "sha256": "26b686f670d414cb5172192da73e1f03178a4d49739d4e645e60ad61545876b7",
- "size": 3648891,
- "notes": "Account email box: first line (Hi Larry,) no longer cut off at the top.",
- "published": "2026-12-07T16:23:48Z",
+ "version": "2.108.12",
+ "file": "releases/CLOSR-update-2.108.12.closr",
+ "sha256": "622e9d61050c941fb346afe898de681dfd1c10a72cf566424d61c2845e1a3ead",
+ "size": 3651688,
+ "notes": "Email safety backstop: the same Hi <Name> can't go to two different people. EMAILR: wider list with 4 lines of preview; refreshes every 8 seconds and instantly on new mail; pinned matches Outlook (conversations pinned once, unpins sync). SPOTR/TRUCKR buttons say what's wrong instead of doing nothing.",
+ "published": "2026-12-07T16:30:07Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
