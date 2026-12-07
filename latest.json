@@ -1,9 +1,9 @@
 {
- "version": "2.108.8",
- "file": "releases/CLOSR-update-2.108.8.closr",
- "sha256": "0ed5193aca7578cbac790058b11f0423b2be990d17f7889cbf9da62fa3dff5a7",
- "size": 3645840,
- "notes": "Track Match cards redesigned: name and address in normal case, a big confidence score, the evidence as three facts (time at the dock, distance, before/after your load), the load and carrier in one line, Create in Salesforce as the main button.",
- "published": "2026-12-07T15:59:17Z",
+ "version": "2.108.9",
+ "file": "releases/CLOSR-update-2.108.9.closr",
+ "sha256": "2bc3c01dbf34acfc82a3605ebd13271da32e1217888913a8eec8cfdcc9beffa4",
+ "size": 3648478,
+ "notes": "Email names fixed: greetings always use the recipient's own first name; learned edits never keep a person's name (bad ones cleaned out); send stops if a name doesn't match; mail merge blocks typed names; shared inboxes get Hi there.",
+ "published": "2026-12-07T16:20:54Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
