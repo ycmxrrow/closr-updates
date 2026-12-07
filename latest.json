@@ -1,9 +1,9 @@
 {
- "version": "2.108.3",
- "file": "releases/CLOSR-update-2.108.3.closr",
- "sha256": "e47604f843e0c97f7c01d8ace951f65ddb037b544e1720920156946b3d491d0f",
- "size": 3638816,
- "notes": "Backup road routing: if the truck router stalls, two more road services are tried (30 s each), so TRACKR keeps real routes. Account page: a Locations list of every plant, warehouse and office found on their website, each with a Map button.",
- "published": "2026-12-07T13:45:48Z",
+ "version": "2.108.4",
+ "file": "releases/CLOSR-update-2.108.4.closr",
+ "sha256": "37fc192688cffd09ac5ae8a73dcf8315ad083de6a784511479050cc6dc49100d",
+ "size": 3639282,
+ "notes": "Track Match: one full scan ever. It starts a minute after CLOSR opens, resumes where it stopped (never starts over), then only checks new loads twice a day. The tab now says exactly what it's doing (scanning, waiting for Salesforce, paused, done + next check).",
+ "published": "2026-12-07T13:53:35Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
