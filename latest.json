@@ -1,9 +1,9 @@
 {
- "version": "2.108.24",
- "file": "releases/CLOSR-update-2.108.24.closr",
- "sha256": "c3a8633f517ccd5c3dc437e3d6d18818a567f16b9efb1e94a90cc26a043863ac",
- "size": 3662885,
- "notes": "Account snapshot (address, website, phone and tags) now shows on every account, including ones outside your Salesforce account list: details are looked up directly.",
- "published": "2026-12-07T19:41:37Z",
+ "version": "2.108.25",
+ "file": "releases/CLOSR-update-2.108.25.closr",
+ "sha256": "d4009339d6a39cab7477239061efa005429253273767934f48930d2349f804ed",
+ "size": 3663048,
+ "notes": "EMAILR: load tag moved up beside the time; only carrier/driver threads (Load-######) get the load color, customer BOL#/PO threads stay plain.",
+ "published": "2026-12-07T19:47:26Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
