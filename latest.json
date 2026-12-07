@@ -1,9 +1,9 @@
 {
- "version": "2.108.28",
- "file": "releases/CLOSR-update-2.108.28.closr",
- "sha256": "d0675ed6fe1844e188d78e1f289ce8f501be5ea5ce3b313dbdb957fd5e4f16e8",
- "size": 3663784,
- "notes": "SCANR fix: the load checker crashed on every load after a recent change, so loads stopped updating and vanished when clicked. Fixed and checked against real loads 132745 and 132918 (BOL and loaded pics now show received). Previous/next account names larger and bolder.",
- "published": "2026-12-07T19:55:50Z",
+ "version": "2.108.29",
+ "file": "releases/CLOSR-update-2.108.29.closr",
+ "sha256": "9244d7f73984b0eb19ab22d69e108631d5285df8bfc2b0343d8cb75dd7020688",
+ "size": 3663791,
+ "notes": "Account snapshot fix: when an account had no details stored locally, the Salesforce lookup came back but the profile never redrew, so the snapshot stayed missing. It now fills in a moment after opening.",
+ "published": "2026-12-07T19:57:06Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
