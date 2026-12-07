@@ -1,9 +1,9 @@
 {
- "version": "2.108.17",
- "file": "releases/CLOSR-update-2.108.17.closr",
- "sha256": "c7f137ef05eca810974d8a8d2cda4882ecdded73d11911032b0636071765863d",
- "size": 3656211,
- "notes": "Account details box stretches across the full width; address, website and phone spread out to fill it.",
- "published": "2026-12-07T16:47:28Z",
+ "version": "2.108.18",
+ "file": "releases/CLOSR-update-2.108.18.closr",
+ "sha256": "83e832c54e74662b10997fe2b334e73029c90069e38b7b9ebc401d3db0d22469",
+ "size": 3656407,
+ "notes": "New contacts and Live Salesforce moved into the Records menu; Live Salesforce is a plain list now (no notification feed or unread badge).",
+ "published": "2026-12-07T16:48:54Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
