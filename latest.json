@@ -1,9 +1,9 @@
 {
- "version": "2.108.14",
- "file": "releases/CLOSR-update-2.108.14.closr",
- "sha256": "def37770c8c6918cb94b29ec6076e659ccf832bfe135a954b8c72c72fed2db2b",
- "size": 3653264,
- "notes": "Account header: Next account is now a matching tile beside the details, map on the right; duplicate locations (same building written two ways) merged.",
- "published": "2026-12-07T16:39:48Z",
+ "version": "2.108.15",
+ "file": "releases/CLOSR-update-2.108.15.closr",
+ "sha256": "e2b9e065e6262bb8165a1a32f6e21fb75ddb694623cd1df915b8f0fb0f486080",
+ "size": 3654974,
+ "notes": "Account header: Previous/Next back on top at a fixed size; address, website, phone up front; industry, employees, revenue, freight estimate and last activity as small tags. EMAILR: click an email's header to minimize or open it.",
+ "published": "2026-12-07T16:44:06Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
