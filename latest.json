@@ -1,9 +1,9 @@
 {
- "version": "2.108.12",
- "file": "releases/CLOSR-update-2.108.12.closr",
- "sha256": "622e9d61050c941fb346afe898de681dfd1c10a72cf566424d61c2845e1a3ead",
- "size": 3651688,
- "notes": "Email safety backstop: the same Hi <Name> can't go to two different people. EMAILR: wider list with 4 lines of preview; refreshes every 8 seconds and instantly on new mail; pinned matches Outlook (conversations pinned once, unpins sync). SPOTR/TRUCKR buttons say what's wrong instead of doing nothing.",
- "published": "2026-12-07T16:30:07Z",
+ "version": "2.108.13",
+ "file": "releases/CLOSR-update-2.108.13.closr",
+ "sha256": "f614038b2562c592721bd2ea862cd7d3889757a8830b1ee482dae26e38e77b27",
+ "size": 3652466,
+ "notes": "Account header streamlined: details in one tight row, locations as compact clickable chips (10 shown, Show all for the rest). EMAILR: clicking a thread opens its most recent email.",
+ "published": "2026-12-07T16:35:29Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
