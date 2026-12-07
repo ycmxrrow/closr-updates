@@ -1,9 +1,9 @@
 {
- "version": "2.108.23",
- "file": "releases/CLOSR-update-2.108.23.closr",
- "sha256": "9c9ef2b38f5c58d3e071ebf7cc6c74aecf186290d45546432b8464e21ea4797e",
- "size": 3662600,
- "notes": "Track Match smart filter: truck rental yards, gas stations, restaurants, hotels, retail stores, dealers, banks, schools and other non-shippers are skipped (refineries and real plants kept); the same company seen more than once shows as one card with a Seen N times tag.",
- "published": "2026-12-07T19:13:09Z",
+ "version": "2.108.24",
+ "file": "releases/CLOSR-update-2.108.24.closr",
+ "sha256": "c3a8633f517ccd5c3dc437e3d6d18818a567f16b9efb1e94a90cc26a043863ac",
+ "size": 3662885,
+ "notes": "Account snapshot (address, website, phone and tags) now shows on every account, including ones outside your Salesforce account list: details are looked up directly.",
+ "published": "2026-12-07T19:41:37Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
