@@ -1,9 +1,9 @@
 {
- "version": "2.108.16",
- "file": "releases/CLOSR-update-2.108.16.closr",
- "sha256": "08634fd3b940ccf79796438715a22f1c3261d28aaf198e0b40cd592fee3a05a4",
- "size": 3656079,
- "notes": "EMAILR previews show only what they wrote: signatures, sign-offs, disclaimers, fraud notices and outside-email banners are cut (driver phone numbers in replies are kept).",
- "published": "2026-12-07T16:45:08Z",
+ "version": "2.108.17",
+ "file": "releases/CLOSR-update-2.108.17.closr",
+ "sha256": "c7f137ef05eca810974d8a8d2cda4882ecdded73d11911032b0636071765863d",
+ "size": 3656211,
+ "notes": "Account details box stretches across the full width; address, website and phone spread out to fill it.",
+ "published": "2026-12-07T16:47:28Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
