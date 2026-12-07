@@ -1,9 +1,9 @@
 {
- "version": "2.108.2",
- "file": "releases/CLOSR-update-2.108.2.closr",
- "sha256": "c66edbf4ffd4cdc223acf54739a2e5e3211845eb5a211d3bbf6391abe08a2144",
- "size": 3637111,
- "notes": "TRACKR: no more giant straight lines. A stalled routing server could freeze road routes; every outside request now times out and retries. Moving trucks without a road route show only their driven path and road ahead; planned guesses are a faint hint. Map legend no longer cut off.",
- "published": "2026-12-07T13:21:56Z",
+ "version": "2.108.3",
+ "file": "releases/CLOSR-update-2.108.3.closr",
+ "sha256": "e47604f843e0c97f7c01d8ace951f65ddb037b544e1720920156946b3d491d0f",
+ "size": 3638816,
+ "notes": "Backup road routing: if the truck router stalls, two more road services are tried (30 s each), so TRACKR keeps real routes. Account page: a Locations list of every plant, warehouse and office found on their website, each with a Map button.",
+ "published": "2026-12-07T13:45:48Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
