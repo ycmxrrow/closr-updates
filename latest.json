@@ -1,9 +1,9 @@
 {
- "version": "2.108.4",
- "file": "releases/CLOSR-update-2.108.4.closr",
- "sha256": "37fc192688cffd09ac5ae8a73dcf8315ad083de6a784511479050cc6dc49100d",
- "size": 3639282,
- "notes": "Track Match: one full scan ever. It starts a minute after CLOSR opens, resumes where it stopped (never starts over), then only checks new loads twice a day. The tab now says exactly what it's doing (scanning, waiting for Salesforce, paused, done + next check).",
- "published": "2026-12-07T13:53:35Z",
+ "version": "2.108.5",
+ "file": "releases/CLOSR-update-2.108.5.closr",
+ "sha256": "5f526a3c5a9654cf153bbc5a2f71516cd4a1f626fe41359691a7f10c5f63ad49",
+ "size": 3640702,
+ "notes": "Track Match unstuck: map lookups now try three map servers and a simpler question when the full one is refused; if all servers are down it pauses and tells you, instead of grinding through every stop. Retries no longer count as stops.",
+ "published": "2026-12-07T14:17:18Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
