@@ -1,9 +1,9 @@
 {
- "version": "2.108.33",
- "file": "releases/CLOSR-update-2.108.33.closr",
- "sha256": "5d5b5a7a1b770148328132fc32d2d9f73a4ac5143ef1bfc1f0e6b9cf2d9667b2",
- "size": 3667163,
- "notes": "Every account profile now has the Account snapshot (same as the Today card: website, phone, HQ, lead status, last conversation, calls, emails, open tasks, verdict). The profile's lower sections (company size, Salesforce entries, patterns, needs, email history, roadmap) get the glass look.",
- "published": "2026-12-07T20:06:37Z",
+ "version": "2.108.34",
+ "file": "releases/CLOSR-update-2.108.34.closr",
+ "sha256": "40f4a975267b435d8dcf63f35166796fc69c61ac30435c8e30f0cfdd8005617f",
+ "size": 3667293,
+ "notes": "EMAILR load bubble: smaller and cleaner, stays visible while you hover, and the time is never pushed off (long sender names shorten instead).",
+ "published": "2026-12-07T20:57:47Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
