@@ -1,9 +1,9 @@
 {
- "version": "2.108.7",
- "file": "releases/CLOSR-update-2.108.7.closr",
- "sha256": "c7251a3b9a40520759cd8d0349ffafdfd0df1a43f1ad611485b3b964b6d5a5c3",
- "size": 3644681,
- "notes": "Track Match scan: progress saves and shows after every load (with the load it's on), slow or failing map servers are skipped for 10 minutes and each try is capped at 15 s, so the scan can't stall. Track Match cards: compact buttons, nothing cut off, cards fill the row.",
- "published": "2026-12-07T15:34:51Z",
+ "version": "2.108.8",
+ "file": "releases/CLOSR-update-2.108.8.closr",
+ "sha256": "0ed5193aca7578cbac790058b11f0423b2be990d17f7889cbf9da62fa3dff5a7",
+ "size": 3645840,
+ "notes": "Track Match cards redesigned: name and address in normal case, a big confidence score, the evidence as three facts (time at the dock, distance, before/after your load), the load and carrier in one line, Create in Salesforce as the main button.",
+ "published": "2026-12-07T15:59:17Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
