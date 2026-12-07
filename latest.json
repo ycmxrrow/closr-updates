@@ -1,9 +1,9 @@
 {
- "version": "2.108.9",
- "file": "releases/CLOSR-update-2.108.9.closr",
- "sha256": "2bc3c01dbf34acfc82a3605ebd13271da32e1217888913a8eec8cfdcc9beffa4",
- "size": 3648478,
- "notes": "Email names fixed: greetings always use the recipient's own first name; learned edits never keep a person's name (bad ones cleaned out); send stops if a name doesn't match; mail merge blocks typed names; shared inboxes get Hi there.",
- "published": "2026-12-07T16:20:54Z",
+ "version": "2.108.10",
+ "file": "releases/CLOSR-update-2.108.10.closr",
+ "sha256": "4e4fbaf8b122f307665a43adcda19d11b6af5a8cecbccec5cd088cad17f33d85",
+ "size": 3648803,
+ "notes": "Account page: company details packed tight (label over value, box sized to what's in it) instead of stretched across the whole width.",
+ "published": "2026-12-07T16:22:53Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
