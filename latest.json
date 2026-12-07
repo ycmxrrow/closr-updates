@@ -1,9 +1,9 @@
 {
- "version": "2.108.21",
- "file": "releases/CLOSR-update-2.108.21.closr",
- "sha256": "eb0a00abd1cb463dfaa2536418c0ebb102789355fdf7049f17972f7c97595df0",
- "size": 3657988,
- "notes": "EMAILR: hovering an email no longer stacks the delete button on top of the attachment/pin marks.",
- "published": "2026-12-07T16:53:51Z",
+ "version": "2.108.22",
+ "file": "releases/CLOSR-update-2.108.22.closr",
+ "sha256": "251c3fc87fab10a38700c52bd7806b797d3b52a0e6f976c013b148241bf61d54",
+ "size": 3659975,
+ "notes": "EMAILR: pinned emails always stay on top again; flagged emails get a yellow hue; clicking an email keeps your scroll place; SPOTR card shows inside load emails with Spot Post; minimized emails show a preview.",
+ "published": "2026-12-07T16:56:50Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
