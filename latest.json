@@ -1,9 +1,9 @@
 {
- "version": "2.108.18",
- "file": "releases/CLOSR-update-2.108.18.closr",
- "sha256": "83e832c54e74662b10997fe2b334e73029c90069e38b7b9ebc401d3db0d22469",
- "size": 3656407,
- "notes": "New contacts and Live Salesforce moved into the Records menu; Live Salesforce is a plain list now (no notification feed or unread badge).",
- "published": "2026-12-07T16:48:54Z",
+ "version": "2.108.19",
+ "file": "releases/CLOSR-update-2.108.19.closr",
+ "sha256": "fb9dd2787db8cf9a3a862aa05ac7ed53ed0e8f3d9215d9724ecc0feba142683a",
+ "size": 3657253,
+ "notes": "TRACKR: no 'two trucks' warning after a new driver phone is sent for tracking; follows the new phone. EMAILR: minimizing/opening an email folds it in place with no flash.",
+ "published": "2026-12-07T16:50:59Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
