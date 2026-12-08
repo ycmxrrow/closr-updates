@@ -1,9 +1,9 @@
 {
- "version": "2.108.37",
- "file": "releases/CLOSR-update-2.108.37.closr",
- "sha256": "3f9010179d73410f952670d638a46f184efc0553ca14b519c98c5e323cdb8762",
- "size": 3667607,
- "notes": "Account names on the priority cards and at the top of the side panel now open the account when clicked.",
- "published": "2026-12-07T21:38:36Z",
+ "version": "2.108.38",
+ "file": "releases/CLOSR-update-2.108.38.closr",
+ "sha256": "a35361b0f73f3f146ff85a55356d2347a9f987ecc34a1119174f217e603e71ee",
+ "size": 3667878,
+ "notes": "EMAILR: the open email's colored left edge is drawn on top, so the email body no longer pokes out over it.",
+ "published": "2026-12-08T13:55:56Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
