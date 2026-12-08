@@ -1,9 +1,9 @@
 {
- "version": "2.108.38",
- "file": "releases/CLOSR-update-2.108.38.closr",
- "sha256": "a35361b0f73f3f146ff85a55356d2347a9f987ecc34a1119174f217e603e71ee",
- "size": 3667878,
- "notes": "EMAILR: the open email's colored left edge is drawn on top, so the email body no longer pokes out over it.",
- "published": "2026-12-08T13:55:56Z",
+ "version": "2.108.39",
+ "file": "releases/CLOSR-update-2.108.39.closr",
+ "sha256": "4a8e8f2029c72d61299e64e032011149ac56ec9c80b7e5fd0da951e6a98b0a08",
+ "size": 3668240,
+ "notes": "EMAILR reading toolbar: solid background that stays on top while you scroll (no more overlap), fits the pane (names hide when it's narrow), Unread capitalized.",
+ "published": "2026-12-08T13:56:53Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
