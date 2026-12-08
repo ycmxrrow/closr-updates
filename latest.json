@@ -1,9 +1,9 @@
 {
- "version": "2.108.56",
- "file": "releases/CLOSR-update-2.108.56.closr",
- "sha256": "7882088870e46e540d24e5d555e200ffe87a873eb0e1049e0cadd0a4aaf82dec",
- "size": 3680295,
- "notes": "Fixed for real: the Company size and revenue box could be grabbed and dragged out of place (a drag handle meant for the email composer was attached to it by mistake). Removed.",
- "published": "2026-12-08T15:40:18Z",
+ "version": "2.108.57",
+ "file": "releases/CLOSR-update-2.108.57.closr",
+ "sha256": "a9d3e60975581060a923558764e21928abf74c58c0c1de192f1a08612fb46d4e",
+ "size": 3684373,
+ "notes": "Smarter Who to reach: reads calls, emails, tasks and notes for handoffs, replies, paperwork and who you keep chasing; skips gatekeepers and people who no longer handle freight",
+ "published": "2026-12-08T18:46:28Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
