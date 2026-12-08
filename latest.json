@@ -1,9 +1,9 @@
 {
- "version": "2.108.40",
- "file": "releases/CLOSR-update-2.108.40.closr",
- "sha256": "6ab1a5c060a45bb42105d99485abe4c0b62b600b036762e14dc9a7a9cd92ba7b",
- "size": 3668467,
- "notes": "PDF viewer opens fitted to the window without the thumbnail strip; a trackpad pinch or ctrl+scroll no longer magnifies the whole CLOSR window.",
- "published": "2026-12-08T13:58:18Z",
+ "version": "2.108.41",
+ "file": "releases/CLOSR-update-2.108.41.closr",
+ "sha256": "6877ee324a76e33de5f9f47ad53ed136be2b1358f7ea7e167c270db6c32266ec",
+ "size": 3668647,
+ "notes": "EMAILR inbox header (title, SPOTR/TRUCKR, search) is solid and stays on top, so emails scrolling underneath no longer show through.",
+ "published": "2026-12-08T14:04:57Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
