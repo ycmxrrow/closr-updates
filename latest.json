@@ -1,9 +1,9 @@
 {
- "version": "2.108.43",
- "file": "releases/CLOSR-update-2.108.43.closr",
- "sha256": "a7e30fb3f42c4a9a9e63f68b8a12d43e53fe9b4994bae91b50e833a20819deac",
- "size": 3670215,
- "notes": "Account snapshot added to the side panel too; glass boxes (roadmap, notes, needs) get inner padding so text and step icons stay inside; company logos now show when the website is only in Salesforce or in a contact's email, and the side panel title has the logo.",
- "published": "2026-12-08T14:25:46Z",
+ "version": "2.108.44",
+ "file": "releases/CLOSR-update-2.108.44.closr",
+ "sha256": "0ca43f00659cf48a8e63204290ce507f69f84dfd286f1c6eda9f762bd0152ceb",
+ "size": 3670302,
+ "notes": "TRACKR customer logos (e.g. Quad Graphics) no longer get stuck on initials when TRACKR opens before your accounts finish loading; they also use websites from Salesforce and contacts' company emails.",
+ "published": "2026-12-08T14:26:20Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
