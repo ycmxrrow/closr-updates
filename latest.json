@@ -1,9 +1,9 @@
 {
- "version": "2.108.66",
- "file": "releases/CLOSR-update-2.108.66.closr",
- "sha256": "ccea7c1d3b90f2d2347e46f5764907bf8ba68cced1204a2ebf693efb9627a818",
- "size": 3726087,
- "notes": "TRACKR trucks match the load's equipment: dry van, reefer, flatbed, tarped flatbed, Conestoga, step deck, RGN/lowboy, hotshot, Sprinter, straight truck, power only",
- "published": "2026-12-08T19:40:45Z",
+ "version": "2.108.67",
+ "file": "releases/CLOSR-update-2.108.67.closr",
+ "sha256": "e1a765e96af562815637e5e429dbb7fa5da4d8d2186930b40bacd8cd4437e3af",
+ "size": 3735625,
+ "notes": "New in-app calendar and dialogs (replacing the dated built-in ones); Refresh beside + Add contact; account name editable from the pencil; Track Match runs weekly on Sunday 5:00 AM; SCANR header buttons evenly spaced; trucks a bit smaller",
+ "published": "2026-12-08T20:03:10Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
