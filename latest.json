@@ -1,9 +1,9 @@
 {
- "version": "2.108.55",
- "file": "releases/CLOSR-update-2.108.55.closr",
- "sha256": "e72efef3c580b0acd8610ed56521cd01b56129ba5365ce8dcb07959ce8729530",
- "size": 3680516,
- "notes": "Home header: Progress and Next are twin glass panels, same size and header row, numbers lined up in one column, raised level with the CLOSR logo.",
- "published": "2026-12-08T15:38:52Z",
+ "version": "2.108.56",
+ "file": "releases/CLOSR-update-2.108.56.closr",
+ "sha256": "7882088870e46e540d24e5d555e200ffe87a873eb0e1049e0cadd0a4aaf82dec",
+ "size": 3680295,
+ "notes": "Fixed for real: the Company size and revenue box could be grabbed and dragged out of place (a drag handle meant for the email composer was attached to it by mistake). Removed.",
+ "published": "2026-12-08T15:40:18Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
