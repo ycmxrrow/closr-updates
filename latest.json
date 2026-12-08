@@ -1,9 +1,9 @@
 {
- "version": "2.108.58",
- "file": "releases/CLOSR-update-2.108.58.closr",
- "sha256": "23a38213af7c86f7d2b83c6fecd97b2f797b0d9fa8dc79fcda463c7dd4d5091c",
- "size": 3707443,
- "notes": "United Container Company logo added; drop any image onto a company logo to set it yourself",
- "published": "2026-12-08T18:56:01Z",
+ "version": "2.108.59",
+ "file": "releases/CLOSR-update-2.108.59.closr",
+ "sha256": "e73fb346f8ce917e484b94a76c558542064d6ee4f88215a8d4e98fb3d685aafa",
+ "size": 3710840,
+ "notes": "Track Match scoped to real freight: drops gas stations, truck stops, stores, offices, mid-load breaks and non-US stops (51 of 80 saved stops removed); plain-English industry tags",
+ "published": "2026-12-08T19:01:27Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
