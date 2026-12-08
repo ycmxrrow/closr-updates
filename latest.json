@@ -1,9 +1,9 @@
 {
- "version": "2.108.44",
- "file": "releases/CLOSR-update-2.108.44.closr",
- "sha256": "0ca43f00659cf48a8e63204290ce507f69f84dfd286f1c6eda9f762bd0152ceb",
- "size": 3670302,
- "notes": "TRACKR customer logos (e.g. Quad Graphics) no longer get stuck on initials when TRACKR opens before your accounts finish loading; they also use websites from Salesforce and contacts' company emails.",
- "published": "2026-12-08T14:26:20Z",
+ "version": "2.108.45",
+ "file": "releases/CLOSR-update-2.108.45.closr",
+ "sha256": "f64473288ef4550d4831d7c6086eb32fa3803b6ff5164a17eb7c2eb57e9bd8ce",
+ "size": 3670632,
+ "notes": "SCANR row actions on one tidy line: Email, Chatter and Track as a joined, color-coded icon strip (names on hover), with Approve beside it.",
+ "published": "2026-12-08T14:52:41Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
