@@ -1,9 +1,9 @@
 {
- "version": "2.108.51",
- "file": "releases/CLOSR-update-2.108.51.closr",
- "sha256": "3a8791f42bd258bcb146beb911d649917fdeff37e082c13bab02f24e375cf3b4",
- "size": 3675457,
- "notes": "Account snapshot condensed: smaller tiles, four across, one line of detail each (hover a tile for the full line); Today / Yesterday capitalized.",
- "published": "2026-12-08T15:20:16Z",
+ "version": "2.108.52",
+ "file": "releases/CLOSR-update-2.108.52.closr",
+ "sha256": "96d0e717443538142da9d074646e038a9d1bb04e025aa5c3c889e41f3ba4dfe0",
+ "size": 3679183,
+ "notes": "Closing formula upgrade: reads follow-up windows from your notes (first week of December, Q4, after the new year, in 2 weeks) and times the call to them; opens on fresh inbound calls/texts; picks the freight decision-maker you've reached lately and skips people who left; best time from when you actually reached that person; Ask follows the bid/what-changed; no slogans or wrong 'near Grand Rapids' hooks.",
+ "published": "2026-12-08T15:24:41Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
