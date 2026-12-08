@@ -1,9 +1,9 @@
 {
- "version": "2.108.53",
- "file": "releases/CLOSR-update-2.108.53.closr",
- "sha256": "94fbe431bd5289bee005cdfd126b3b324ad95c43126eb5a520af16786e84c178",
- "size": 3679536,
- "notes": "CLOSR uses the whole window (no more 1280px column in the middle). Account pages go to three columns on wide screens: the plan (snapshot, closing formula, contacts) | what you know (company read, account details) | activity.",
- "published": "2026-12-08T15:32:25Z",
+ "version": "2.108.54",
+ "file": "releases/CLOSR-update-2.108.54.closr",
+ "sha256": "0b8120abba88aa983b6f5aaafcc902f1ec290e7714da12c3f90f80c4d0cd9c0b",
+ "size": 3679821,
+ "notes": "Account page columns rebalanced: left = the plan and scoring (snapshot, closing formula, pattern fit, why this score, roadmap); middle = what you know (company read, other contacts, play call, company size, Salesforce entries, needs, email history, notes); right = activity.",
+ "published": "2026-12-08T15:35:48Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
