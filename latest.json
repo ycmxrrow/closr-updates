@@ -1,9 +1,9 @@
 {
- "version": "2.108.42",
- "file": "releases/CLOSR-update-2.108.42.closr",
- "sha256": "ec1fd8456cca0a146696024049dfc1a97a02086fbb20ad9325822580e2264aeb",
- "size": 3669360,
- "notes": "EMAILR: click Pinned to minimize or show your pinned emails (remembers your choice; shows the count while minimized).",
- "published": "2026-12-08T14:10:00Z",
+ "version": "2.108.43",
+ "file": "releases/CLOSR-update-2.108.43.closr",
+ "sha256": "a7e30fb3f42c4a9a9e63f68b8a12d43e53fe9b4994bae91b50e833a20819deac",
+ "size": 3670215,
+ "notes": "Account snapshot added to the side panel too; glass boxes (roadmap, notes, needs) get inner padding so text and step icons stay inside; company logos now show when the website is only in Salesforce or in a contact's email, and the side panel title has the logo.",
+ "published": "2026-12-08T14:25:46Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
