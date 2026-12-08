@@ -1,9 +1,9 @@
 {
- "version": "2.108.62",
- "file": "releases/CLOSR-update-2.108.62.closr",
- "sha256": "f50c97573049c33b43cf8d2f5eb95320433e841d912cdfb63b13857c72efaf66",
- "size": 3719588,
- "notes": "TRACKR map: clear truck markers with load-number tags and heading arrows (no more beam), glowing cased route lines, flowing road-ahead, lit land, state labels, highways when zoomed, deeper 3D slab, city names no longer flash when zooming out",
- "published": "2026-12-08T19:21:00Z",
+ "version": "2.108.63",
+ "file": "releases/CLOSR-update-2.108.63.closr",
+ "sha256": "623560900f4fa77b3ea5827d483211061eafec7a7010fecfaa6dbe91e90b4181",
+ "size": 3720547,
+ "notes": "TRACKR: real side-view truck markers in the load color, smaller load-number tag. CLOSR home always starts at the top of your queue after bouncing around; accounts with a task pushed to a later date stay out of the queue until then",
+ "published": "2026-12-08T19:26:39Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
