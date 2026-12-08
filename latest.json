@@ -1,9 +1,9 @@
 {
- "version": "2.108.50",
- "file": "releases/CLOSR-update-2.108.50.closr",
- "sha256": "4c9b82c8412d5dd093d6f224f12309d021a578247b723338d3195269f0c7d52c",
- "size": 3675142,
- "notes": "Closing formula: each step is a padded row with the number, label and text in their own columns, all inside the box.",
- "published": "2026-12-08T15:19:31Z",
+ "version": "2.108.51",
+ "file": "releases/CLOSR-update-2.108.51.closr",
+ "sha256": "3a8791f42bd258bcb146beb911d649917fdeff37e082c13bab02f24e375cf3b4",
+ "size": 3675457,
+ "notes": "Account snapshot condensed: smaller tiles, four across, one line of detail each (hover a tile for the full line); Today / Yesterday capitalized.",
+ "published": "2026-12-08T15:20:16Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
