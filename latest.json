@@ -1,9 +1,9 @@
 {
- "version": "2.108.65",
- "file": "releases/CLOSR-update-2.108.65.closr",
- "sha256": "d90fcfba6febe1cf7c2cef5de5a6ac7101ba0b7d16e693d212223776151b0857",
- "size": 3721830,
- "notes": "TRACKR: aerial-view semi trucks (cab in the load color, white trailer, windshield, mirrors), nose-first along the road",
- "published": "2026-12-08T19:34:48Z",
+ "version": "2.108.66",
+ "file": "releases/CLOSR-update-2.108.66.closr",
+ "sha256": "ccea7c1d3b90f2d2347e46f5764907bf8ba68cced1204a2ebf693efb9627a818",
+ "size": 3726087,
+ "notes": "TRACKR trucks match the load's equipment: dry van, reefer, flatbed, tarped flatbed, Conestoga, step deck, RGN/lowboy, hotshot, Sprinter, straight truck, power only",
+ "published": "2026-12-08T19:40:45Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
