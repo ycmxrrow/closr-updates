@@ -1,9 +1,9 @@
 {
- "version": "2.108.48",
- "file": "releases/CLOSR-update-2.108.48.closr",
- "sha256": "46eb67062a50236715402ba5ed87605a91c00c7080d3cf43dcc3613ef040b713",
- "size": 3674830,
- "notes": "SCANR rows all line up: every load has the same four controls in the same spots (Track shows as a dimmed placeholder once delivered) and Approve is one fixed size in every state.",
- "published": "2026-12-08T15:15:00Z",
+ "version": "2.108.49",
+ "file": "releases/CLOSR-update-2.108.49.closr",
+ "sha256": "93b3095989d043f5cf62618952182e443dd398014f1bc8a22225fd08b80e37b2",
+ "size": 3674966,
+ "notes": "TRACKR load logos now come straight from each load's customer website in Salesforce (fixes Quad Graphics, Vallen and any customer whose name doesn't match an account exactly).",
+ "published": "2026-12-08T15:17:10Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
