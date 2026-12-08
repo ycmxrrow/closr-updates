@@ -1,9 +1,9 @@
 {
- "version": "2.108.57",
- "file": "releases/CLOSR-update-2.108.57.closr",
- "sha256": "a9d3e60975581060a923558764e21928abf74c58c0c1de192f1a08612fb46d4e",
- "size": 3684373,
- "notes": "Smarter Who to reach: reads calls, emails, tasks and notes for handoffs, replies, paperwork and who you keep chasing; skips gatekeepers and people who no longer handle freight",
- "published": "2026-12-08T18:46:28Z",
+ "version": "2.108.58",
+ "file": "releases/CLOSR-update-2.108.58.closr",
+ "sha256": "23a38213af7c86f7d2b83c6fecd97b2f797b0d9fa8dc79fcda463c7dd4d5091c",
+ "size": 3707443,
+ "notes": "United Container Company logo added; drop any image onto a company logo to set it yourself",
+ "published": "2026-12-08T18:56:01Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
