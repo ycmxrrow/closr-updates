@@ -1,9 +1,9 @@
 {
- "version": "2.108.63",
- "file": "releases/CLOSR-update-2.108.63.closr",
- "sha256": "623560900f4fa77b3ea5827d483211061eafec7a7010fecfaa6dbe91e90b4181",
- "size": 3720547,
- "notes": "TRACKR: real side-view truck markers in the load color, smaller load-number tag. CLOSR home always starts at the top of your queue after bouncing around; accounts with a task pushed to a later date stay out of the queue until then",
- "published": "2026-12-08T19:26:39Z",
+ "version": "2.108.64",
+ "file": "releases/CLOSR-update-2.108.64.closr",
+ "sha256": "f2ba5f9e21899efec3b9de35f9522ed078b51f2269d5ced07842e5622e4ff47d",
+ "size": 3721069,
+ "notes": "TRACKR trucks turn with the road and drive nose-first toward their destination",
+ "published": "2026-12-08T19:32:21Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
