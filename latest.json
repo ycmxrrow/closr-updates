@@ -1,9 +1,9 @@
 {
- "version": "2.108.46",
- "file": "releases/CLOSR-update-2.108.46.closr",
- "sha256": "939b70a75133abf7d136d46ef82f720e7b177f51e951f7ef940f11e939cc901a",
- "size": 3673983,
- "notes": "Account snapshot redone as glass tiles with the working picture (last talked, last touch, who to reach, calls and connect rate, emails and replies, next task, lead status, loads, verdict); no more repeating the address/website/phone. Pattern match fixed; profile boxes can't get stuck out of place; CLOSR's sentences and reasons start with a capital letter.",
- "published": "2026-12-08T15:04:25Z",
+ "version": "2.108.47",
+ "file": "releases/CLOSR-update-2.108.47.closr",
+ "sha256": "174c740024569995045b919feb76892643c44e49ac9beb87cfeaff8ece92b155",
+ "size": 3674666,
+ "notes": "SCANR buttons makeover: round glass Email / Chatter / Track buttons with their own colors and clear states (amber dot = files in email not in Chatter yet, dashed = no email), and an Approve pill that's red when ready, quiet when not, green once approved.",
+ "published": "2026-12-08T15:13:56Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
