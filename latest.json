@@ -1,9 +1,9 @@
 {
- "version": "2.108.64",
- "file": "releases/CLOSR-update-2.108.64.closr",
- "sha256": "f2ba5f9e21899efec3b9de35f9522ed078b51f2269d5ced07842e5622e4ff47d",
- "size": 3721069,
- "notes": "TRACKR trucks turn with the road and drive nose-first toward their destination",
- "published": "2026-12-08T19:32:21Z",
+ "version": "2.108.65",
+ "file": "releases/CLOSR-update-2.108.65.closr",
+ "sha256": "d90fcfba6febe1cf7c2cef5de5a6ac7101ba0b7d16e693d212223776151b0857",
+ "size": 3721830,
+ "notes": "TRACKR: aerial-view semi trucks (cab in the load color, white trailer, windshield, mirrors), nose-first along the road",
+ "published": "2026-12-08T19:34:48Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
