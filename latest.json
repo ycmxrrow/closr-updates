@@ -1,9 +1,9 @@
 {
- "version": "2.108.52",
- "file": "releases/CLOSR-update-2.108.52.closr",
- "sha256": "96d0e717443538142da9d074646e038a9d1bb04e025aa5c3c889e41f3ba4dfe0",
- "size": 3679183,
- "notes": "Closing formula upgrade: reads follow-up windows from your notes (first week of December, Q4, after the new year, in 2 weeks) and times the call to them; opens on fresh inbound calls/texts; picks the freight decision-maker you've reached lately and skips people who left; best time from when you actually reached that person; Ask follows the bid/what-changed; no slogans or wrong 'near Grand Rapids' hooks.",
- "published": "2026-12-08T15:24:41Z",
+ "version": "2.108.53",
+ "file": "releases/CLOSR-update-2.108.53.closr",
+ "sha256": "94fbe431bd5289bee005cdfd126b3b324ad95c43126eb5a520af16786e84c178",
+ "size": 3679536,
+ "notes": "CLOSR uses the whole window (no more 1280px column in the middle). Account pages go to three columns on wide screens: the plan (snapshot, closing formula, contacts) | what you know (company read, account details) | activity.",
+ "published": "2026-12-08T15:32:25Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
