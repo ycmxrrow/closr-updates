@@ -1,9 +1,9 @@
 {
- "version": "2.108.47",
- "file": "releases/CLOSR-update-2.108.47.closr",
- "sha256": "174c740024569995045b919feb76892643c44e49ac9beb87cfeaff8ece92b155",
- "size": 3674666,
- "notes": "SCANR buttons makeover: round glass Email / Chatter / Track buttons with their own colors and clear states (amber dot = files in email not in Chatter yet, dashed = no email), and an Approve pill that's red when ready, quiet when not, green once approved.",
- "published": "2026-12-08T15:13:56Z",
+ "version": "2.108.48",
+ "file": "releases/CLOSR-update-2.108.48.closr",
+ "sha256": "46eb67062a50236715402ba5ed87605a91c00c7080d3cf43dcc3613ef040b713",
+ "size": 3674830,
+ "notes": "SCANR rows all line up: every load has the same four controls in the same spots (Track shows as a dimmed placeholder once delivered) and Approve is one fixed size in every state.",
+ "published": "2026-12-08T15:15:00Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
