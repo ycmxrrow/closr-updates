@@ -1,9 +1,9 @@
 {
- "version": "2.108.45",
- "file": "releases/CLOSR-update-2.108.45.closr",
- "sha256": "f64473288ef4550d4831d7c6086eb32fa3803b6ff5164a17eb7c2eb57e9bd8ce",
- "size": 3670632,
- "notes": "SCANR row actions on one tidy line: Email, Chatter and Track as a joined, color-coded icon strip (names on hover), with Approve beside it.",
- "published": "2026-12-08T14:52:41Z",
+ "version": "2.108.46",
+ "file": "releases/CLOSR-update-2.108.46.closr",
+ "sha256": "939b70a75133abf7d136d46ef82f720e7b177f51e951f7ef940f11e939cc901a",
+ "size": 3673983,
+ "notes": "Account snapshot redone as glass tiles with the working picture (last talked, last touch, who to reach, calls and connect rate, emails and replies, next task, lead status, loads, verdict); no more repeating the address/website/phone. Pattern match fixed; profile boxes can't get stuck out of place; CLOSR's sentences and reasons start with a capital letter.",
+ "published": "2026-12-08T15:04:25Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
