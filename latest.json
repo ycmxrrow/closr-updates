@@ -1,9 +1,9 @@
 {
- "version": "2.108.60",
- "file": "releases/CLOSR-update-2.108.60.closr",
- "sha256": "4e24b0cc21fe6b6cd654ccf8e387474830f5a6f5609e36ac5ee973f06511e4ad",
- "size": 3711811,
- "notes": "Vallen logo: when Google has no real icon, CLOSR now tries DuckDuckGo and the company's own site icons; c/o accounts use the main company's logo",
- "published": "2026-12-08T19:04:43Z",
+ "version": "2.108.61",
+ "file": "releases/CLOSR-update-2.108.61.closr",
+ "sha256": "d65025fe656c3568c7adc3e75b8931c3735786e44402db74a9beaf578ec50438",
+ "size": 3715827,
+ "notes": "NEWBIZ never suggests accounts you've worked before (calls, emails, tasks, created, taken or released); freight spend on every lead row with a Biggest freight spend sort; revenue estimated from headcount; discovery now covers all 48 states",
+ "published": "2026-12-08T19:11:51Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
