@@ -1,9 +1,9 @@
 {
- "version": "2.108.54",
- "file": "releases/CLOSR-update-2.108.54.closr",
- "sha256": "0b8120abba88aa983b6f5aaafcc902f1ec290e7714da12c3f90f80c4d0cd9c0b",
- "size": 3679821,
- "notes": "Account page columns rebalanced: left = the plan and scoring (snapshot, closing formula, pattern fit, why this score, roadmap); middle = what you know (company read, other contacts, play call, company size, Salesforce entries, needs, email history, notes); right = activity.",
- "published": "2026-12-08T15:35:48Z",
+ "version": "2.108.55",
+ "file": "releases/CLOSR-update-2.108.55.closr",
+ "sha256": "e72efef3c580b0acd8610ed56521cd01b56129ba5365ce8dcb07959ce8729530",
+ "size": 3680516,
+ "notes": "Home header: Progress and Next are twin glass panels, same size and header row, numbers lined up in one column, raised level with the CLOSR logo.",
+ "published": "2026-12-08T15:38:52Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
