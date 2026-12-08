@@ -1,9 +1,9 @@
 {
- "version": "2.108.59",
- "file": "releases/CLOSR-update-2.108.59.closr",
- "sha256": "e73fb346f8ce917e484b94a76c558542064d6ee4f88215a8d4e98fb3d685aafa",
- "size": 3710840,
- "notes": "Track Match scoped to real freight: drops gas stations, truck stops, stores, offices, mid-load breaks and non-US stops (51 of 80 saved stops removed); plain-English industry tags",
- "published": "2026-12-08T19:01:27Z",
+ "version": "2.108.60",
+ "file": "releases/CLOSR-update-2.108.60.closr",
+ "sha256": "4e24b0cc21fe6b6cd654ccf8e387474830f5a6f5609e36ac5ee973f06511e4ad",
+ "size": 3711811,
+ "notes": "Vallen logo: when Google has no real icon, CLOSR now tries DuckDuckGo and the company's own site icons; c/o accounts use the main company's logo",
+ "published": "2026-12-08T19:04:43Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
