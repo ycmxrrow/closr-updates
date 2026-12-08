@@ -1,9 +1,9 @@
 {
- "version": "2.108.61",
- "file": "releases/CLOSR-update-2.108.61.closr",
- "sha256": "d65025fe656c3568c7adc3e75b8931c3735786e44402db74a9beaf578ec50438",
- "size": 3715827,
- "notes": "NEWBIZ never suggests accounts you've worked before (calls, emails, tasks, created, taken or released); freight spend on every lead row with a Biggest freight spend sort; revenue estimated from headcount; discovery now covers all 48 states",
- "published": "2026-12-08T19:11:51Z",
+ "version": "2.108.62",
+ "file": "releases/CLOSR-update-2.108.62.closr",
+ "sha256": "f50c97573049c33b43cf8d2f5eb95320433e841d912cdfb63b13857c72efaf66",
+ "size": 3719588,
+ "notes": "TRACKR map: clear truck markers with load-number tags and heading arrows (no more beam), glowing cased route lines, flowing road-ahead, lit land, state labels, highways when zoomed, deeper 3D slab, city names no longer flash when zooming out",
+ "published": "2026-12-08T19:21:00Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
