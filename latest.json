@@ -1,9 +1,9 @@
 {
- "version": "2.108.71",
- "file": "releases/CLOSR-update-2.108.71.closr",
- "sha256": "30b8023f712bce3008d7efe7e1957e10ae26a3b378440d8dbf7125d42ab646fe",
- "size": 4317189,
- "notes": "TRACKR map: opens instantly with pre-drawn shapes and last-known loads, glides while you drag, same speed at 60/75/144 Hz; SCANR Approve no longer jumps or loses clicks; ZoomInfo importer moved to the account page; better who-books-freight search",
- "published": "2026-12-09T01:46:45Z",
+ "version": "2.108.72",
+ "file": "releases/CLOSR-update-2.108.72.closr",
+ "sha256": "c3c5538da0c3a66a4988ff807b1454d2d4c6bd9b730c76036c4f770480c5b4d2",
+ "size": 4340938,
+ "notes": "UPDATR: driver check-ins by text (intro, tracking, BOL + loaded pictures, POD) with rotating wording learned from your RingCentral texts; glass top tabs with a magnifying lens and 3D tilt",
+ "published": "2026-12-09T01:58:40Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
