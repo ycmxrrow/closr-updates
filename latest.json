@@ -1,9 +1,9 @@
 {
- "version": "2.108.69",
- "file": "releases/CLOSR-update-2.108.69.closr",
- "sha256": "349a05e6c209638414793de4d8cab61753bfba3d5fdeb54d1647d6de22d7f6c6",
- "size": 3797839,
- "notes": "NEWBIZ: glass look, readable lead card with website, 524 ZoomInfo companies (heavy haul, hazmat, drayage, intermodal), no dealerships or carmaker plants, ZoomInfo tab to import contacts, Salesforce Qualified fields filled automatically",
- "published": "2026-12-09T00:58:57Z",
+ "version": "2.108.70",
+ "file": "releases/CLOSR-update-2.108.70.closr",
+ "sha256": "74cd77e2d7892b76980f6898ac25ad5f0351c066cb3eec7bf3224daa82607a10",
+ "size": 3799683,
+ "notes": "SPOTR and TRUCKR answer EMAILR instantly (bridge fix), EMAILR opens emails you've seen instantly and prefetches the newest 30 plus anything you hover, folders show at once",
+ "published": "2026-12-09T01:28:03Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
