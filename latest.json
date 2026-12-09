@@ -1,9 +1,9 @@
 {
- "version": "2.108.67",
- "file": "releases/CLOSR-update-2.108.67.closr",
- "sha256": "e1a765e96af562815637e5e429dbb7fa5da4d8d2186930b40bacd8cd4437e3af",
- "size": 3735625,
- "notes": "New in-app calendar and dialogs (replacing the dated built-in ones); Refresh beside + Add contact; account name editable from the pencil; Track Match runs weekly on Sunday 5:00 AM; SCANR header buttons evenly spaced; trucks a bit smaller",
- "published": "2026-12-08T20:03:10Z",
+ "version": "2.108.68",
+ "file": "releases/CLOSR-update-2.108.68.closr",
+ "sha256": "f43d689f9dd3cf52eb498d31df77b3990037475f90923bba6f447f4ae65f188f",
+ "size": 3753829,
+ "notes": "9-tile snapshot, distinct load colors, clickable TRACKR KPIs, cycling ticker, task row fixes, contact editor restyle, bigger map, bell notices, stricter verdict, Dead accounts in Revive",
+ "published": "2026-12-09T00:34:12Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
