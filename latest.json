@@ -1,9 +1,9 @@
 {
- "version": "2.108.70",
- "file": "releases/CLOSR-update-2.108.70.closr",
- "sha256": "74cd77e2d7892b76980f6898ac25ad5f0351c066cb3eec7bf3224daa82607a10",
- "size": 3799683,
- "notes": "SPOTR and TRUCKR answer EMAILR instantly (bridge fix), EMAILR opens emails you've seen instantly and prefetches the newest 30 plus anything you hover, folders show at once",
- "published": "2026-12-09T01:28:03Z",
+ "version": "2.108.71",
+ "file": "releases/CLOSR-update-2.108.71.closr",
+ "sha256": "30b8023f712bce3008d7efe7e1957e10ae26a3b378440d8dbf7125d42ab646fe",
+ "size": 4317189,
+ "notes": "TRACKR map: opens instantly with pre-drawn shapes and last-known loads, glides while you drag, same speed at 60/75/144 Hz; SCANR Approve no longer jumps or loses clicks; ZoomInfo importer moved to the account page; better who-books-freight search",
+ "published": "2026-12-09T01:46:45Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
