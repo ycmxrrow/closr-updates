@@ -1,9 +1,9 @@
 {
- "version": "2.108.73",
- "file": "releases/CLOSR-update-2.108.73.closr",
- "sha256": "9ec8f9b16f6e941371fadcbb92bc1ecdfebe16fa291f3a51897fe0c4dffd90d0",
- "size": 4341319,
- "notes": "SCANR: no more flash when you open it (keeps its full size in the background, shows only once styled, rows colored in the same frame)",
- "published": "2026-12-09T02:02:58Z",
+ "version": "2.108.74",
+ "file": "releases/CLOSR-update-2.108.74.closr",
+ "sha256": "c5516cb4fe1faaa0c31409df171be470b617912fa97b3568c95f79bffb77733c",
+ "size": 4354475,
+ "notes": "Crystal-clear tab glass with no jump on click; UPDATR: clearer layout, proofread texts, dispatcher texts and emails, rate con compliance with deduction evidence; EMAILR: Aptos 12, glass reply screen, @mentions, no hover jump, clearer shading, load tag on the subject line",
+ "published": "2026-12-10T20:38:06Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
