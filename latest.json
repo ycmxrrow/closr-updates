@@ -1,9 +1,9 @@
 {
- "version": "2.108.78",
- "file": "releases/CLOSR-update-2.108.78.closr",
- "sha256": "31b2d41cf2f8bd8200d69559a48a3cb8359b56c0341ea14eff1813a2819730dd",
- "size": 4402513,
- "notes": "SCANR refresh keeps the page on screen (no black flash); bell and email lists close on any outside click; version menu shows above every page; EMAILR rows never re-wrap on hover; UPDATR: big Text / Email dispatch choice, Load-# wording, proper grammar, dispatch emails reply all on the load tender thread only; TRACKR trucks and live lines keep moving while you drag; ports and rail ramps on the TRACKR map; tighter CLOSR home; accounts open at their top; task counts match",
- "published": "2026-12-10T21:31:03Z",
+ "version": "2.108.79",
+ "file": "releases/CLOSR-update-2.108.79.closr",
+ "sha256": "1b06424b705dcdb7e3de362bf63c69a11eaead85f2c47c0d451b6559d36d0d85",
+ "size": 4404475,
+ "notes": "Edit company shows the full Salesforce address and ZIP and fills missing street, ZIP, phone and description from their website; Today bar and Previous/Next on one line (no synced text); account details sit in one line with no wasted space",
+ "published": "2026-12-10T21:36:20Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
