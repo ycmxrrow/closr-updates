@@ -1,9 +1,9 @@
 {
- "version": "2.108.74",
- "file": "releases/CLOSR-update-2.108.74.closr",
- "sha256": "c5516cb4fe1faaa0c31409df171be470b617912fa97b3568c95f79bffb77733c",
- "size": 4354475,
- "notes": "Crystal-clear tab glass with no jump on click; UPDATR: clearer layout, proofread texts, dispatcher texts and emails, rate con compliance with deduction evidence; EMAILR: Aptos 12, glass reply screen, @mentions, no hover jump, clearer shading, load tag on the subject line",
- "published": "2026-12-10T20:38:06Z",
+ "version": "2.108.75",
+ "file": "releases/CLOSR-update-2.108.75.closr",
+ "sha256": "2c974f391167a1d1581fd01fc995b734a0501b5e4d2600f67c37080214703fc0",
+ "size": 4372627,
+ "notes": "Bubble tab glass with no dividers; contacts refresh live from Salesforce and new contacts stick; address search in Edit company; ZoomInfo opens the company page; email signature added when missing; SCANR comment box, Undo button and refresh fixed; account map shows Canada and Mexico, clustered sites, deeper location search; Previous/Next above the card; envelope for email notifications; task count, links, order and scroll fixes; need-contacts helper; warehousing and 4PL types; stricter lookalikes; Track Match websites; brighter text; no space-bar or text-highlight surprises",
+ "published": "2026-12-10T20:57:12Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
