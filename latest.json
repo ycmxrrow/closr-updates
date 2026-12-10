@@ -1,9 +1,9 @@
 {
- "version": "2.108.77",
- "file": "releases/CLOSR-update-2.108.77.closr",
- "sha256": "45c064248b082e27da9e7622a9e9e8699c6bab6e4d23beac93f74d8f28ed15e2",
- "size": 4398331,
- "notes": "New NEWBIZ tab: Specialized freight. Drayage, Intermodal, Oversize & heavy haul and Hazmat each get a profile with glass equipment art, a Leads tab with data previews, and a detailed data tab (2025 port volumes, origin shift, Great Lakes ports, rail ramps, lane fit, trailer limits, hazard classes, insurance minimums, playbooks, sources, live-ship links)",
- "published": "2026-12-10T21:17:18Z",
+ "version": "2.108.78",
+ "file": "releases/CLOSR-update-2.108.78.closr",
+ "sha256": "31b2d41cf2f8bd8200d69559a48a3cb8359b56c0341ea14eff1813a2819730dd",
+ "size": 4402513,
+ "notes": "SCANR refresh keeps the page on screen (no black flash); bell and email lists close on any outside click; version menu shows above every page; EMAILR rows never re-wrap on hover; UPDATR: big Text / Email dispatch choice, Load-# wording, proper grammar, dispatch emails reply all on the load tender thread only; TRACKR trucks and live lines keep moving while you drag; ports and rail ramps on the TRACKR map; tighter CLOSR home; accounts open at their top; task counts match",
+ "published": "2026-12-10T21:31:03Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
