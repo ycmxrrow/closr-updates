@@ -1,9 +1,9 @@
 {
- "version": "2.108.75",
- "file": "releases/CLOSR-update-2.108.75.closr",
- "sha256": "2c974f391167a1d1581fd01fc995b734a0501b5e4d2600f67c37080214703fc0",
- "size": 4372627,
- "notes": "Bubble tab glass with no dividers; contacts refresh live from Salesforce and new contacts stick; address search in Edit company; ZoomInfo opens the company page; email signature added when missing; SCANR comment box, Undo button and refresh fixed; account map shows Canada and Mexico, clustered sites, deeper location search; Previous/Next above the card; envelope for email notifications; task count, links, order and scroll fixes; need-contacts helper; warehousing and 4PL types; stricter lookalikes; Track Match websites; brighter text; no space-bar or text-highlight surprises",
- "published": "2026-12-10T20:57:12Z",
+ "version": "2.108.76",
+ "file": "releases/CLOSR-update-2.108.76.closr",
+ "sha256": "df9b3bd4d8351c8394fa6dcdc810b2fedd82b97d3918662d42e24c1581f70357",
+ "size": 4374445,
+ "notes": "Tab hover is a bubble and the glass is clearer; NEWBIZ filters keep working after every pick; Previous/Next account sit in their own row above the card; EMAILR scroll bars hidden",
+ "published": "2026-12-10T21:06:22Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
