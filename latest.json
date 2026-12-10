@@ -1,9 +1,9 @@
 {
- "version": "2.108.76",
- "file": "releases/CLOSR-update-2.108.76.closr",
- "sha256": "df9b3bd4d8351c8394fa6dcdc810b2fedd82b97d3918662d42e24c1581f70357",
- "size": 4374445,
- "notes": "Tab hover is a bubble and the glass is clearer; NEWBIZ filters keep working after every pick; Previous/Next account sit in their own row above the card; EMAILR scroll bars hidden",
- "published": "2026-12-10T21:06:22Z",
+ "version": "2.108.77",
+ "file": "releases/CLOSR-update-2.108.77.closr",
+ "sha256": "45c064248b082e27da9e7622a9e9e8699c6bab6e4d23beac93f74d8f28ed15e2",
+ "size": 4398331,
+ "notes": "New NEWBIZ tab: Specialized freight. Drayage, Intermodal, Oversize & heavy haul and Hazmat each get a profile with glass equipment art, a Leads tab with data previews, and a detailed data tab (2025 port volumes, origin shift, Great Lakes ports, rail ramps, lane fit, trailer limits, hazard classes, insurance minimums, playbooks, sources, live-ship links)",
+ "published": "2026-12-10T21:17:18Z",
  "publisher_expires": "2027-01-28T16:35:11Z"
 }
